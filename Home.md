@@ -51,7 +51,7 @@ _Back:_
   * Conference
   * Data
   * [[Journal|Journal-references]]
-  * Pre-print
+  * [[Pre-print|pre-print-references]]
   * Periodical
   * Report
   * Software

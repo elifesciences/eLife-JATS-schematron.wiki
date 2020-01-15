@@ -56,7 +56,7 @@ _Back:_
   - Chapter
  - Conference
  - Data
- - Journal
+ - [[Journal|Journal-references]]
  - Periodical
  - Report
  - Software

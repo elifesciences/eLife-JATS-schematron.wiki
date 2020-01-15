@@ -29,7 +29,7 @@ Pre-print references capture articles which have been uploaded to a pre-print se
 XML for standard references of this style (several variants) and the corresponding display
 
 ```
-<ref id="bib3">
+    <ref id="bib3">
         <element-citation publication-type="preprint">
             <person-group person-group-type="author">
                 <name>

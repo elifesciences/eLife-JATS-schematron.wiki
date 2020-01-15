@@ -23,7 +23,7 @@ Journal references capture articles published in academic journals, usually cons
 ### Optional elements
 
 * `<volume>` [volume]
-* `<fpage>` and `<lpage>` OR `<elocation-id>` [page range for the article OR elocation ID for the article]
+* `<fpage>` and `<lpage>` OR `<elocation-id>` [page range OR elocation ID for the article]
 * `<pub-id pub-id-type="doi">` [DOI for the article, if one exists]
 * `<pub-id pub-id-type="pmid">` [PubMed ID for the article, if one exists]
 

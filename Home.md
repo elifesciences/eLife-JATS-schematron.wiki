@@ -48,7 +48,7 @@ _Back:_
   * Book
     * Whole book
     * Chapter
-  * Conference
+  * [[Conference|Conference-references]]
   * Data
   * [[Journal|Journal-references]]
   * [[Pre-print|pre-print-references]]

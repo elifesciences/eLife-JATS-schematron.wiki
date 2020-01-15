@@ -33,7 +33,7 @@ _Body:_
  - Inline tables
 - Body assets
  - Figures
-  -- Figure supplements
+  - Figure supplements
   - Video supplements
   - Source data/code
  - Tables

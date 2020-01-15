@@ -87,4 +87,4 @@ XML for standard references of this style (several variants) and the correspondi
 List of errors and warnings that can occur, with guidance on how to solve each problem or on when it is OK to let the warning go by and not change anything. Plus cases like spotting unexpanded journal names, title and source running together, problems with group authors etc.
 
 ## Further reading
-Links to related pages that might be useful (internal wiki pages and external resources e.g. crossref, pubmed etc.)
+Links to related pages that might be useful (internal wiki pages and external resources e.g. bioRxiv, pubmed etc.)

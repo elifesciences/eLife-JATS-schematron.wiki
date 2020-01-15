@@ -10,16 +10,16 @@ Hello world.
 
 _Front:_
 
-Title
-Subject areas
-Keywords
-Author list
-Affiliations
-Contributions
-Competing interests
-Abstract
-Impact Statement
-Digest
+- Title
+- Subject areas
+- Keywords
+- Author list
+- Affiliations
+- Contributions
+- Competing interests
+- Abstract
+- Impact Statement
+- Digest
 
 _Body:_
 
@@ -33,7 +33,7 @@ _Body:_
  - Inline tables
 - Body assets
  - Figures
-  - Figure supplements
+  -- Figure supplements
   - Video supplements
   - Source data/code
  - Tables

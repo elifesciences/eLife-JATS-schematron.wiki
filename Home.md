@@ -4,16 +4,40 @@ Welcome to the eLife-JATS-schematron wiki!
 
 _Front:_
 
-* Title
+* XML header/DTD version
+* Journal metadata
+* Article IDs
+* Article citation details
+* Licensing and copyright
 * Subject areas
 * Keywords
-* Author list
-* Affiliations
-* Contributions
-* Competing interests
+* Article title
+* Author names
+* Author IDs
+* Corresponding author status
+* Email address
+* Author affiliations
+* Present addresses
+* Author contributions
+* Author competing interests
+* Deceased status
+* Group authors
+* Bio
+* Equal contributior status
+* On behalf of
+* Non-author contributor names
+* Non-author contributor roles
+* Non-auhtor contributor affiliations
+* Publication dates
+* Submission history
+* Self URI/Download PDF
+* Related articles
+* Keywords
+* Funding
 * Abstract
 * Impact Statement
 * Digest
+* Clinical trial information
 
 _Body:_
 

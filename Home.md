@@ -26,10 +26,13 @@ _Front:_
   * Group authors
   * Bio
   * Equal contributior status
-* On behalf of
-* Non-author contributor names
-* Non-author contributor roles
-* Non-author contributor affiliations
+  * On behalf of
+* Non-author contributors
+  * Editor names
+  * Editor roles
+  * Editor affiliations
+  * Reviewer names
+  * Review affiliations
 * Publication dates
 * Submission history
 * Self URI/Download PDF

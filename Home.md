@@ -1,8 +1,8 @@
 Welcome to the eLife-JATS-schematron wiki!
 
-**Article structure**
+# Article structure
 
-_Front:_
+## Front
 
 * XML header/DTD version
 * Journal metadata
@@ -44,35 +44,57 @@ _Front:_
   * Digest
 * Clinical trial information
 
-_Body:_
+## Body
 
-* Headings
+* Sections
 * Paragraphs
-  * Reference citatons
+* Style elements
+* Citations
+  * Reference citations
   * Asset citations
-  * Formatting
-  * Inline maths
-  * Equations
-  * Inline tables
+* Special characters
+* Display quotes
+* Hyperlinks
+* Lists
+* Boxes
+* Code blocks
+* Equations
+* RRIDs
 * Body assets
   * Figures
     * Figure supplements
     * Video supplements
-    * Source data/code
+    * Figure source data/code
+  * Chemical structures
+  * Schema
   * Tables
-    * Source data/code
+    * Table source data/code
+    * Table footnotes
+    * Graphics in tables
   * Videos
-    * Source data/code
+    * Video source data/code
   * Asset-level licensing
-* Code
 
-_Back:_
+## Back
 
 * Acknowledgements
-* Funding
-* Data availability
 * Appendices
+  * Appendix assets
+    * Appendix figures
+      * Appendix figure supplements
+      * Appendix video supplements
+      * Appendix figure source data/code
+    * Appendix chemical structures
+    * Appendix schema
+    * Appendix tables
+      * Appendix table source data/code
+* Ethics
+* Data availability
 * Additional files
+  * Supplementary files
+  * Transparent reporting form
+  * Source code
+  * Source data
 * References
   * Book
     * Whole book
@@ -85,5 +107,3 @@ _Back:_
   * Report
   * Software
   * Thesis
-
-

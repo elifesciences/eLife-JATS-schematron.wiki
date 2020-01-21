@@ -50,8 +50,9 @@ XML:
 ```
 Display:
 
+***
 Aivazian D, Serrano RL, Pfeffer S. 2006. TIP47 is a key effector for Rab9 localization. _The Journal of Cell Biology_ **173**:917–926. DOI:[10.1083/jcb.200510010](https://doi.org/10.1083/jcb.200510010) PMID:[16769818](https://www.ncbi.nlm.nih.gov/pubmed/16769818)
-
+***
 ### 2) Journal reference with eLocation ID.
 XML:
 ```

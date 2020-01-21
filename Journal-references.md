@@ -5,17 +5,15 @@ Within the reference list, Journal references capture articles published in acad
 
 ## Structure
 
-### Container elements
-* ` <ref id="bib50">` [reference container with ID used to cite the reference]
-* `<element-citation publication-type="journal">` [element citation tag, indicating this is a structure reference, with reference type attribute]
-
 ### Mandatory elements
 
+* ` <ref id="bib50">` [reference container with ID used to cite the reference]
+* `<element-citation publication-type="journal">` [element citation tag, indicating this is a structure reference, with reference type attribute]
 * `<person-group person-group-type="author">` [author list container]
   * `<name>` [individual author name container]
     * `<surname>` [author surname]
     * `<given-names>` [author initials]
-  * `<collab>` [group author name]
+  * AND/OR `<collab>` [group author name]
 * `<year>` [publication year; requires attribute iso-8601-date equal to contents of date]
 * `<article-title>` [article title]
 * `<source>` [journal name]

@@ -95,7 +95,7 @@ Welcome to the eLife-JATS-schematron wiki!
   * Transparent reporting form
   * Source code
   * Source data
-* References
+* [References](https://github.com/elifesciences/eLife-JATS-schematron/wiki/References)
   * Book
     * Whole book
     * Chapter

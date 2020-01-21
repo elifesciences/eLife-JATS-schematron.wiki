@@ -1,4 +1,4 @@
-This is a page about entries for journals in the reference list. If you want to know about how to cite references in the text, please go _here_.
+This is a page about entries for journals in the [reference list](https://github.com/elifesciences/eLife-JATS-schematron/wiki/References). If you want to know about how to cite references in the text, please go _here_.
 
 ## Description
 Within the reference list, Journal references capture articles published in academic journals, usually consisting of an author list, a year of publication, an article title, a journal name, a volume and a page-range or eLocation ID.

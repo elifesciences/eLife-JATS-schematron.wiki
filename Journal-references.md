@@ -3,13 +3,13 @@ This is a page about entries for journals in the reference list. If you want to 
 ## Description
 Journal references capture articles published in academic journals, usually consisting of an author list, a year of publication, an article title, a journal name, a volume and a page-range or eLocation ID.
 
-## Mandatory and optional elements
+## Structure
 
 ### Container elements
-* ` <ref id="bib50">`
-* `<element-citation publication-type="journal">`
+* ` <ref id="bib50">` [reference container with ID used to cite the reference]
+* `<element-citation publication-type="journal">` [element citation tag, indicating this is a structure reference, with reference type attribute]
 
-### Required elements
+### Mandatory elements
 
 * `<person-group person-group-type="author">` [author list container]
   * `<name>` [individual author name container]
@@ -28,28 +28,64 @@ Journal references capture articles published in academic journals, usually cons
 * `<pub-id pub-id-type="pmid">` [PubMed ID for the article, if one exists]
 
 ## Examples
-XML for standard references of this style (several variants) and the corresponding display
+### 1) Journal reference with page range.
+XML:
+```
+    <ref id="bib1">
+        <element-citation publication-type="journal">
+            <person-group person-group-type="author">
+                <name><surname>Aivazian</surname><given-names>D</given-names></name>
+                <name><surname>Serrano</surname><given-names>RL</given-names></name>
+                <name><surname>Pfeffer</surname><given-names>S</given-names></name>
+            </person-group>
+            <year iso-8601-date="2006">2006</year>
+            <article-title>TIP47 is a key effector for Rab9 localization</article-title>
+            <source>The Journal of Cell Biology</source>
+            <volume>173</volume>
+            <fpage>917</fpage>
+            <lpage>926</lpage>
+            <pub-id pub-id-type="doi">10.1083/jcb.200510010</pub-id>
+            <pub-id pub-id-type="pmid">16769818</pub-id>
+        </element-citation>
+```
+Display:
 
+Aivazian D, Serrano RL, Pfeffer S. 2006. TIP47 is a key effector for Rab9 localization. _The Journal of Cell Biology_ **173**:917–926. DOI:10.1083/jcb.200510010 PMID:16769818
+
+### 2) Journal reference with eLocation ID.
+XML:
 ```
     <ref id="bib5">
         <element-citation publication-type="journal">
             <person-group person-group-type="author">
-                <name><surname>Brettar</surname><given-names>I</given-names></name>
-                <name><surname>Christen</surname><given-names>R</given-names></name>
-                <name><surname>Hofle</surname><given-names>M</given-names></name>
+                <name><surname>Llorca</surname><given-names>A</given-names></name>
+                <name><surname>Ciceri</surname><given-names>G</given-names></name>
+                <name><surname>Beattie</surname><given-names>R</given-names></name>
+                <name><surname>Wong</surname><given-names>FK</given-names></name>
+                <name><surname>Diana</surname><given-names>G</given-names></name>
+                <name><surname>Serafeimidou-Pouliou</surname><given-names>E</given-names></name>
+                <name><surname>Fern&#x00E1;ndez-Otero</surname><given-names>M</given-names></name>
+                <name><surname>Streicher</surname><given-names>C</given-names></name>
+                <name><surname>Arnold</surname><given-names>SJ</given-names></name>
+                <name><surname>Meyer</surname><given-names>M</given-names></name>
+                <name><surname>Hippenmeyer</surname><given-names>S</given-names></name>
+                <name><surname>Maravall</surname><given-names>M</given-names></name>
+                <name><surname>Marin</surname><given-names>O</given-names></name>
             </person-group>
-            <year iso-8601-date="2004">2004a</year>
-            <article-title>Aquiflexum balticum gen. nov., sp nov., a novel marine bacterium of the
-            Cytophaga-Flavobacterium-Bacteroides group isolated from surface water of the central Baltic Sea</article-title>
-            <source>International Journal of Systematic and Evolutionary Microbiology</source>
-            <volume>54</volume>
-            <fpage>2335</fpage>
-            <lpage>2341</lpage>
-            <pub-id pub-id-type="doi">10.1099/ijs.0.63255-0</pub-id>
-            <pub-id pub-id-type="pmid">15545480</pub-id>
+            <year iso-8601-date="2019">2019</year>
+            <article-title>A stochastic framework of neurogenesis underlies the assembly of neocortical
+               cytoarchitecture</article-title>
+            <source>eLife</source>
+            <volume>8</volume>
+            <elocation-id>e51381</elocation-id>
+            <pub-id pub-id-type="doi">10.7554/eLife.51381</pub-id>
+            <pub-id pub-id-type="pmid">31736464</pub-id>
         </element-citation>
     </ref>
 ```
+Display:
+
+Llorca A, Ciceri G, Beattie R, Wong FK, Diana G, Serafeimidou-Pouliou E, Fern&#x00E1;ndez-Otero M, Streicher C, Arnold SJ, Meyer M, Hippenmeyer S, Maravall M, Marin O. 2019. A stochastic framework of neurogenesis underlies the assembly of neocortical cytoarchitecture. _eLife_ **8**:e51381. DOI:10.7554/eLife.51381 PMID:31736464
 
 ## Troubleshooting
 List of errors and warnings that can occur, with guidance on how to solve each problem or on when it is OK to let the warning go by and not change anything. Plus cases like spotting unexpanded journal names, title and source running together, problems with group authors etc.

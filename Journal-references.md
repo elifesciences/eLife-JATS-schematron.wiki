@@ -1,7 +1,7 @@
 This is a page about entries for journals in the reference list. If you want to know about how to cite references in the text, please go _here_.
 
 ## Description
-Journal references capture articles published in academic journals, usually consisting of an author list, a year of publication, an article title, a journal name, a volume and a page-range or eLocation ID.
+Within the reference list, Journal references capture articles published in academic journals, usually consisting of an author list, a year of publication, an article title, a journal name, a volume and a page-range or eLocation ID.
 
 ## Structure
 
@@ -28,7 +28,7 @@ Journal references capture articles published in academic journals, usually cons
 * `<pub-id pub-id-type="pmid">` [PubMed ID for the article, if one exists]
 
 ## Examples
-### 1) Journal reference with page range.
+### Journal reference with page range.
 XML:
 ```
     <ref id="bib1">
@@ -52,7 +52,7 @@ Display:
 ***
 Aivazian D, Serrano RL, Pfeffer S. 2006. TIP47 is a key effector for Rab9 localization. _The Journal of Cell Biology_ **173**:917–926. DOI:[10.1083/jcb.200510010](https://doi.org/10.1083/jcb.200510010) PMID:[16769818](https://www.ncbi.nlm.nih.gov/pubmed/16769818)
 ***
-### 2) Journal reference with eLocation ID.
+### Journal reference with eLocation ID.
 XML:
 ```
     <ref id="bib5">
@@ -91,5 +91,6 @@ Llorca A, Ciceri G, Beattie R, Wong FK, Diana G, Serafeimidou-Pouliou E, Fern&#x
 ## Troubleshooting
 List of errors and warnings that can occur, with guidance on how to solve each problem or on when it is OK to let the warning go by and not change anything. Plus cases like spotting unexpanded journal names, title and source running together, problems with group authors etc.
 
-## Further reading
-Links to related pages that might be useful (internal wiki pages and external resources e.g. crossref, pubmed etc.)
+## Further reading and links
+* https://www.ncbi.nlm.nih.gov/pubmed
+* https://search.crossref.org/?q=

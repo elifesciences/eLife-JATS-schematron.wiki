@@ -50,7 +50,7 @@ XML:
 ```
 Display:
 
-Aivazian D, Serrano RL, Pfeffer S. 2006. TIP47 is a key effector for Rab9 localization. _The Journal of Cell Biology_ **173**:917–926. DOI:[10.1083/jcb.200510010](https://doi.org/10.1083/jcb.200510010) PMID:16769818
+Aivazian D, Serrano RL, Pfeffer S. 2006. TIP47 is a key effector for Rab9 localization. _The Journal of Cell Biology_ **173**:917–926. DOI:[10.1083/jcb.200510010](https://doi.org/10.1083/jcb.200510010) PMID:[16769818](https://www.ncbi.nlm.nih.gov/pubmed/16769818)
 
 ### 2) Journal reference with eLocation ID.
 XML:
@@ -85,7 +85,7 @@ XML:
 ```
 Display:
 
-Llorca A, Ciceri G, Beattie R, Wong FK, Diana G, Serafeimidou-Pouliou E, Fern&#x00E1;ndez-Otero M, Streicher C, Arnold SJ, Meyer M, Hippenmeyer S, Maravall M, Marin O. 2019. A stochastic framework of neurogenesis underlies the assembly of neocortical cytoarchitecture. _eLife_ **8**:e51381. DOI:[10.7554/eLife.51381](https://doi.org/10.7554/eLife.51381) PMID:31736464
+Llorca A, Ciceri G, Beattie R, Wong FK, Diana G, Serafeimidou-Pouliou E, Fern&#x00E1;ndez-Otero M, Streicher C, Arnold SJ, Meyer M, Hippenmeyer S, Maravall M, Marin O. 2019. A stochastic framework of neurogenesis underlies the assembly of neocortical cytoarchitecture. _eLife_ **8**:e51381. DOI:[10.7554/eLife.51381](https://doi.org/10.7554/eLife.51381) PMID:[31736464](https://www.ncbi.nlm.nih.gov/pubmed/31736464)
 
 ## Troubleshooting
 List of errors and warnings that can occur, with guidance on how to solve each problem or on when it is OK to let the warning go by and not change anything. Plus cases like spotting unexpanded journal names, title and source running together, problems with group authors etc.

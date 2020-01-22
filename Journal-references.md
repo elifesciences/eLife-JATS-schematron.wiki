@@ -7,7 +7,7 @@ Within the reference list, Journal references capture articles published in acad
 
 | Component     | Contains    |  XML  | Required? |
 | ------------- |-------------|-------|:---------:|
-| Author list   | The list of authors for the journal article. Can include individuals and group authors. | `<person-group person-group-type="author"><name><surname>Bloggs</surname><given-names></given-names></name><collab>Some group</collab></person-group>` | Yes |
+| Author list   | The list of authors for the journal article. Can include individuals and group authors. | `<person-group person-group-type="author"> <name> <surname>Bloggs</surname> <given-names>J</given-names> </name> <collab>Some group</collab> </person-group>` | Yes |
 | Year | The year the article was published. Can include a letter suffix if required to distinguish citations. | `<year iso-8601-date="2006">2006</year>` | Yes |
 | Article title | The title of the article. Can contain italics, superscript and subscript as required. |  `<article-title>TIP47 is a key effector for Rab9 localization</article-title>` | Yes |
 | Journal name | The name of the journal in which the article was published. | `<source>The Journal of Cell Biology</source>` | Yes |

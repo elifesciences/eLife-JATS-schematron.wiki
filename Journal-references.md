@@ -84,35 +84,43 @@ XML:
 ## Troubleshooting
 List of errors and warnings that can occur, with guidance on how to solve each problem or on when it is OK to let the warning go by and not change anything. Plus cases like spotting unexpanded journal names, title and source running together, problems with group authors etc.
 
-[err-elem-cit-journal-2-1] Each `<element-citation>` of type 'journal' must contain one and only one <person-group> element. Reference 'bibX' has <person-group> elements.
+### [err-elem-cit-journal-2-1] Each `<element-citation>` of type 'journal' must contain one and only one <person-group> element. Reference 'bib_' has <person-group> elements.
 
-[err-elem-cit-journal-2-2] Each `<element-citation>` of type 'journal' must contain one <person-group> with the attribute person-group-type 'author'. Reference 'bibX' has a `<person-group>` type of 'XXXX'.
+**Action:** If there is no author list present, one will need to be added to the reference. Look the article up online if possible; otherwise raise an author query on the proof for the missing information. In cases where no author is given, 'Anon' will most likely need to be added as a `<collab>`. Alternatively, if the article is considered an editorial piece, use the name of the journal as the `<collab>`.
 
-[err-elem-cit-journal-3-1] Each `<element-citation>` of type 'journal' must contain one and only one `<article-title>` element. Reference 'bibX' has X <article-title> elements.
+### [err-elem-cit-journal-2-2] Each `<element-citation>` of type 'journal' must contain one <person-group> with the attribute person-group-type 'author'. Reference 'bib_' has a `<person-group>` type of '_____'.
 
-[err-elem-cit-journal-4-1] Each `<element-citation>` of type 'journal' must contain one and only one <source> element. Reference 'bibX' has X `<source>` elements.
+**Action:** Remove the extra non-author `<person-group>`. Editors are never listed for journal references.
 
-[err-elem-cit-journal-4-2-2] A `<source>` element within a <element-citation> of type 'journal' may not contain child elements. Reference 'bibX' has disallowed child elements.
+### [err-elem-cit-journal-3-1] Each `<element-citation>` of type 'journal' must contain one and only one `<article-title>` element. Reference 'bib_' has _ <article-title> elements.
 
-[err-elem-cit-journal-5-1-3] There may be no more than one <volume> element within a `<element-citation>` of type 'journal'. Reference 'bibX' has X `<volume>` elements.
+**Action:** Identify and add in the article title. If the authors have not provided this information but have given other bibliographic details (e.g. journal, volume, page range or elocation ID) it may be possible to search for the article online. This is especially easy if they have given the DOI! If there are not enough details to find the article, raise an author query to ask for the missing title.
 
-[err-elem-cit-journal-6-5-1] `<lpage>` is only allowed if `<fpage>` is present. Reference 'bibX' has X `<lpage>` but no `<fpage>`.
+### [err-elem-cit-journal-4-1] Each `<element-citation>` of type 'journal' must contain one and only one <source> element. Reference 'bib_' has _ `<source>` elements.
 
-[err-elem-cit-journal-6-5-2] `<lpage>` must be larger than `<fpage>`, if present. Reference 'bibX' has first page `<fpage>` = 'X' but last page `<lpage>` = 'Y'.
+**Action:** Identify and add in the journal name. Check that the journal name has not been accidentally captured as part of the article title. If the authors have not provided this information but have given other bibliographic details (e.g. article title, volume, page range or elocation ID) it may be possible to search for the article online. This is especially easy if they have given the DOI! If there are not enough details to find the article, raise an author query to ask for the missing journal name.
 
-[err-elem-cit-journal-6-7] The following elements may not occur more than once in an <element-citation>: <fpage>, <lpage>, `<elocation-id>`, and `<comment>In press</comment>`. Reference 'bibX' has X `<fpage>`, X `<lpage>`, X `<elocation-id>`, and X `<comment>` elements.
+### [err-elem-cit-journal-4-2-2] A `<source>` element within a <element-citation> of type 'journal' may not contain child elements. Reference 'bib_' has disallowed child elements.
 
-[err-elem-cit-journal-12] The only elements allowed as children of `<element-citation>` with the publication-type="journal" are: `<person-group>`, `<year>`, `<article-title>`, `<source>`, `<volume>`, `<fpage>`, `<lpage>`, `<elocation-id>`, `<comment>`, and `<pub-id>`. Reference 'bibX' has other elements.
+### [err-elem-cit-journal-5-1-3] There may be no more than one <volume> element within a `<element-citation>` of type 'journal'. Reference 'bib_' has X `<volume>` elements.
 
-[err-elem-cit-journal-3-2] An `<article-title>` element in a reference may contain characters and `<italic>`, `<sub>`, and `<sup>`. No other elements are allowed. Reference 'bibX' does not meet this requirement.
+### [err-elem-cit-journal-6-5-1] `<lpage>` is only allowed if `<fpage>` is present. Reference 'bib_' has _ `<lpage>` but no `<fpage>`.
 
-[err-elem-cit-journal-5-1-2] A `<volume>` element within a `<element-citation>` of type 'journal' must contain at least one character and may not contain child elements. Reference 'bibX' has too few characters and/or child elements.
+### [err-elem-cit-journal-6-5-2] `<lpage>` must be larger than `<fpage>`, if present. Reference 'bib_' has first page `<fpage>` = '__' but last page `<lpage>` = '__'.
 
-[err-elem-cit-journal-6-2] If `<fpage>` is present, neither `<elocation-id>` nor `<comment>In press</comment>` may be present. Reference 'bibX' has X `<fpage>` and one of those elements.
+### [err-elem-cit-journal-6-7] The following elements may not occur more than once in an <element-citation>: <fpage>, <lpage>, `<elocation-id>`, and `<comment>In press</comment>`. Reference 'bib_' has __ `<fpage>`, __ `<lpage>`, __ `<elocation-id>`, and __ `<comment>` elements.
 
-[err-elem-cit-journal-6-6] If the content of `<fpage>` begins with a letter, then the content of `<lpage>` must begin with the same letter. Reference 'bibX' does not.
+### [err-elem-cit-journal-12] The only elements allowed as children of `<element-citation>` with the publication-type="journal" are: `<person-group>`, `<year>`, `<article-title>`, `<source>`, `<volume>`, `<fpage>`, `<lpage>`, `<elocation-id>`, `<comment>`, and `<pub-id>`. Reference 'bibX' has other elements.
 
-[err-elem-cit-journal-6-3] If `<elocation-id>` is present, neither `<fpage>` nor `<comment>In press</comment>` may be present. Reference 'bibX' has X `<elocation-id>` and one of those elements.
+### [err-elem-cit-journal-3-2] An `<article-title>` element in a reference may contain characters and `<italic>`, `<sub>`, and `<sup>`. No other elements are allowed. Reference 'bib_' does not meet this requirement.
+
+### [err-elem-cit-journal-5-1-2] A `<volume>` element within a `<element-citation>` of type 'journal' must contain at least one character and may not contain child elements. Reference 'bib_' has too few characters and/or child elements.
+
+### [err-elem-cit-journal-6-2] If `<fpage>` is present, neither `<elocation-id>` nor `<comment>In press</comment>` may be present. Reference 'bibX' has _ `<fpage>` and one of those elements.
+
+### [err-elem-cit-journal-6-6] If the content of `<fpage>` begins with a letter, then the content of `<lpage>` must begin with the same letter. Reference 'bib_' does not.
+
+### [err-elem-cit-journal-6-3] If `<elocation-id>` is present, neither `<fpage>` nor `<comment>In press</comment>` may be present. Reference 'bib_' has __ `<elocation-id>` and one of those elements.
 
 [err-elem-cit-journal-6-4] If `<comment>In press</comment>` is present, neither `<fpage>` nor `<elocation-id>` may be present. Reference 'bibX' has one of those elements.
 
@@ -172,10 +180,11 @@ Journal ref 'bibX' has the journal title . Should it be a conference type refere
 
 Journal ref 'bibX' has a journal title containing a year - XXXX. Should it be a conference type reference instead? Or should the year be removed from the journal title?
 
-bibX is a article, but has a page number, which is incorrect.
+### bibX is a article, but has a page number, which is incorrect.
 
-**Rule:** bibX is a journal ref without a doi. Should it have one?
-**Action: ** If the article has a PubMed ID but no DOI, the reference will not have a DOI and can be left as it is. If there is no PMID, the first step is to revalidate the reference to ensure it's not just a system glitch. If this reveals nothing, look the article up online (Google search, PubMed, Crossref) to see if it has been assigned a DOI. Some articles will not have DOIs. This is particularly common with older articles e.g. those published before ~1990.
+### bibX is a journal ref without a doi. Should it have one?
+
+**Action:** If the article has a PubMed ID but no DOI, the reference will not have a DOI and can be left as it is. If there is no PMID, the first step is to revalidate the reference to ensure it's not just a system glitch. If this reveals nothing, look the article up online (Google search, PubMed, Crossref) to see if it has been assigned a DOI. Some articles will not have DOIs. This is particularly common with older articles e.g. those published before ~1990.
 While doing this check, keep an eye out for differing article information. If the author names or the title are slightly different from the published details or what is recorded in PubMed, the validator will not identify the reference.
 
 **Example:**

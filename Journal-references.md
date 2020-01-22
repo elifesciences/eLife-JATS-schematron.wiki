@@ -89,43 +89,43 @@ Llorca A, Ciceri G, Beattie R, Wong FK, Diana G, Serafeimidou-Pouliou E, Fern&#x
 ## Troubleshooting
 List of errors and warnings that can occur, with guidance on how to solve each problem or on when it is OK to let the warning go by and not change anything. Plus cases like spotting unexpanded journal names, title and source running together, problems with group authors etc.
 
-[err-elem-cit-journal-2-1] Each <element-citation> of type 'journal' must contain one and only one <person-group> element. Reference 'bibX' has <person-group> elements.
+[err-elem-cit-journal-2-1] Each `<element-citation>` of type 'journal' must contain one and only one <person-group> element. Reference 'bibX' has <person-group> elements.
 
-[err-elem-cit-journal-2-2] Each <element-citation> of type 'journal' must contain one <person-group> with the attribute person-group-type 'author'. Reference 'bibX' has a <person-group> type of 'XXXX'.
+[err-elem-cit-journal-2-2] Each `<element-citation>` of type 'journal' must contain one <person-group> with the attribute person-group-type 'author'. Reference 'bibX' has a `<person-group>` type of 'XXXX'.
 
-[err-elem-cit-journal-3-1] Each <element-citation> of type 'journal' must contain one and only one <article-title> element. Reference 'bibX' has X <article-title> elements.
+[err-elem-cit-journal-3-1] Each `<element-citation>` of type 'journal' must contain one and only one `<article-title>` element. Reference 'bibX' has X <article-title> elements.
 
-[err-elem-cit-journal-4-1] Each <element-citation> of type 'journal' must contain one and only one <source> element. Reference 'bibX' has X <source> elements.
+[err-elem-cit-journal-4-1] Each `<element-citation>` of type 'journal' must contain one and only one <source> element. Reference 'bibX' has X `<source>` elements.
 
-[err-elem-cit-journal-4-2-2] A <source> element within a <element-citation> of type 'journal' may not contain child elements. Reference 'bibX' has disallowed child elements.
+[err-elem-cit-journal-4-2-2] A `<source>` element within a <element-citation> of type 'journal' may not contain child elements. Reference 'bibX' has disallowed child elements.
 
-[err-elem-cit-journal-5-1-3] There may be no more than one <volume> element within a <element-citation> of type 'journal'. Reference 'bibX' has X <volume> elements.
+[err-elem-cit-journal-5-1-3] There may be no more than one <volume> element within a `<element-citation>` of type 'journal'. Reference 'bibX' has X `<volume>` elements.
 
-[err-elem-cit-journal-6-5-1] <lpage> is only allowed if <fpage> is present. Reference 'bibX' has X <lpage> but no <fpage>.
+[err-elem-cit-journal-6-5-1] `<lpage>` is only allowed if `<fpage>` is present. Reference 'bibX' has X `<lpage>` but no `<fpage>`.
 
-[err-elem-cit-journal-6-5-2] <lpage> must be larger than <fpage>, if present. Reference 'bibX' has first page <fpage> = 'X' but last page <lpage> = 'Y'.
+[err-elem-cit-journal-6-5-2] `<lpage>` must be larger than `<fpage>`, if present. Reference 'bibX' has first page `<fpage>` = 'X' but last page `<lpage>` = 'Y'.
 
-[err-elem-cit-journal-6-7] The following elements may not occur more than once in an <element-citation>: <fpage>, <lpage>, <elocation-id>, and <comment>In press</comment>. Reference 'bibX' has X <fpage>, X <lpage>, X <elocation-id>, and X <comment> elements.
+[err-elem-cit-journal-6-7] The following elements may not occur more than once in an <element-citation>: <fpage>, <lpage>, `<elocation-id>`, and `<comment>In press</comment>`. Reference 'bibX' has X `<fpage>`, X `<lpage>`, X `<elocation-id>`, and X `<comment>` elements.
 
-[err-elem-cit-journal-12] The only elements allowed as children of <element-citation> with the publication-type="journal" are: <person-group>, <year>, <article-title>, <source>, <volume>, <fpage>, <lpage>, <elocation-id>, <comment>, and <pub-id>. Reference 'bibX' has other elements.
+[err-elem-cit-journal-12] The only elements allowed as children of `<element-citation>` with the publication-type="journal" are: `<person-group>`, `<year>`, `<article-title>`, `<source>`, `<volume>`, `<fpage>`, `<lpage>`, `<elocation-id>`, `<comment>`, and `<pub-id>`. Reference 'bibX' has other elements.
 
-[err-elem-cit-journal-3-2] An <article-title> element in a reference may contain characters and <italic>, <sub>, and <sup>. No other elements are allowed. Reference 'bibX' does not meet this requirement.
+[err-elem-cit-journal-3-2] An `<article-title>` element in a reference may contain characters and `<italic>`, `<sub>`, and `<sup>`. No other elements are allowed. Reference 'bibX' does not meet this requirement.
 
-[err-elem-cit-journal-5-1-2] A <volume> element within a <element-citation> of type 'journal' must contain at least one character and may not contain child elements. Reference 'bibX' has too few characters and/or child elements.
+[err-elem-cit-journal-5-1-2] A `<volume>` element within a `<element-citation>` of type 'journal' must contain at least one character and may not contain child elements. Reference 'bibX' has too few characters and/or child elements.
 
-[err-elem-cit-journal-6-2] If <fpage> is present, neither <elocation-id> nor <comment>In press</comment> may be present. Reference 'bibX' has X <fpage> and one of those elements.
+[err-elem-cit-journal-6-2] If `<fpage>` is present, neither `<elocation-id>` nor `<comment>In press</comment>` may be present. Reference 'bibX' has X `<fpage>` and one of those elements.
 
-[err-elem-cit-journal-6-6] If the content of <fpage> begins with a letter, then the content of <lpage> must begin with the same letter. Reference 'bibX' does not.
+[err-elem-cit-journal-6-6] If the content of `<fpage>` begins with a letter, then the content of `<lpage>` must begin with the same letter. Reference 'bibX' does not.
 
-[err-elem-cit-journal-6-3] If <elocation-id> is present, neither <fpage> nor <comment>In press</comment> may be present. Reference 'bibX' has X <elocation-id> and one of those elements.
+[err-elem-cit-journal-6-3] If `<elocation-id>` is present, neither `<fpage>` nor `<comment>In press</comment>` may be present. Reference 'bibX' has X `<elocation-id>` and one of those elements.
 
-[err-elem-cit-journal-6-4] If <comment>In press</comment> is present, neither <fpage> nor <elocation-id> may be present. Reference 'bibX' has one of those elements.
+[err-elem-cit-journal-6-4] If `<comment>In press</comment>` is present, neither `<fpage>` nor `<elocation-id>` may be present. Reference 'bibX' has one of those elements.
 
-[err-elem-cit-journal-13] Comment elements with content other than 'In press' are not allowed. Reference 'bibX' has such a <comment> element.
+[err-elem-cit-journal-13] Comment elements with content other than 'In press' are not allowed. Reference 'bibX' has such a `<comment>` element.
 
-[err-elem-cit-journal-10] If <pub-id pub-id-type="pmid"> is present, the content must be all numeric. The content of <pub-id pub-id-type="pmid"> in Reference 'bibX' is XXXX.
+[err-elem-cit-journal-10] If `<pub-id pub-id-type="pmid">` is present, the content must be all numeric. The content of `<pub-id pub-id-type="pmid">` in Reference 'bibX' is XXXX.
 
-[err-elem-cit-journal-9-1] Each <pub-id>, if present in a journal reference, must have a @pub-id-type of either "doi" or "pmid". The pub-id-type attribute on <pub-id> in Reference 'bibX' is XXXX.
+[err-elem-cit-journal-9-1] Each `<pub-id>`, if present in a journal reference, must have a @pub-id-type of either "doi" or "pmid". The pub-id-type attribute on `<pub-id>` in Reference 'bibX' is XXXX.
 
 ref bibX references an organism - 'XXXXXXXXXX' - but there is no italic element with that correct capitalisation or spacing.
 
@@ -163,24 +163,27 @@ ref 'bibX' has an article-title which begins with 'Correction', 'Retraction' or 
 
 ref 'bibX' has an article-title which contains the text ' journal '. Is a journal title (source) erroneously included in the title? - ''
 
-ref '' has an article-title with one child element, and no text. This is almost certainly incorrect. -
+ref 'bibX' has an article-title with one child element, and no text. This is almost certainly incorrect. -
 
 element contains the replacement character '�' which is unallowed -
 
-ref '' is a journal, but it doesn't have a page range or e-location. Is this right?
+ref 'bibX' is a journal, but it doesn't have a page range or e-location. Is this right?
 
-ref '' has a source , but it is captured as a journal not a preprint.
+ref 'bibX' has a source , but it is captured as a journal not a preprint.
 
-ref '' is an article, but it has no doi in the format 10.7554/eLife.00000, which must be incorrect.
+ref 'bibX' is an article, but it has no doi in the format 10.7554/eLife.00000, which must be incorrect.
 
-Journal ref '' has the journal title . Should it be a conference type reference instead?
+Journal ref 'bibX' has the journal title . Should it be a conference type reference instead?
 
-Journal ref '' has a journal title containing a year - . Should it be a conference type reference instead? Or should the year be removed from the journal title?
+Journal ref 'bibX' has a journal title containing a year - XXXX. Should it be a conference type reference instead? Or should the year be removed from the journal title?
 
-is a article, but has a page number, which is incorrect.
+bibX is a article, but has a page number, which is incorrect.
 
-is a journal ref without a doi. Should it have one?
+**Rule:** bibX is a journal ref without a doi. Should it have one?
+**Action: ** If the article has a PubMed ID but no DOI, the reference will not have a DOI and can be left as it is. If there is no PMID, the first step is to revalidate the reference to ensure it's not just a system glitch. If this reveals nothing, look the article up online (Google search, PubMed, Crossref) to see if it has been assigned a DOI. Some articles will not have DOIs. This is particularly common with older articles e.g. those published before ~1990.
+While doing this check, keep an eye out for differing article information. If the author names or the title are slightly different from the published details or what is recorded in PubMed, the validator will not identify the reference.
 
+**Example:**
 
 ## Further reading and links
 * https://www.ncbi.nlm.nih.gov/pubmed

@@ -110,15 +110,23 @@ List of errors and warnings that can occur, with guidance on how to solve each p
 
 ### [err-elem-cit-journal-6-5-1] `<lpage>` is only allowed if `<fpage>` is present. Reference 'bib_' has _ `<lpage>` but no `<fpage>`.
 
-**Action:**
+**Action:** Look up the article online to identify the appropriate page range information and correct the reference. Check whether the last page present is supposed to be a single first page or an elocation ID.
 
 ### [err-elem-cit-journal-6-5-2] `<lpage>` must be larger than `<fpage>`, if present. Reference 'bib_' has first page `<fpage>` = '__' but last page `<lpage>` = '__'.
 
+**Action:** Look up the article online to identify the appropriate page range information and correct the reference.
+
 ### [err-elem-cit-journal-6-7] The following elements may not occur more than once in an <element-citation>: <fpage>, <lpage>, `<elocation-id>`, and `<comment>In press</comment>`. Reference 'bib_' has __ `<fpage>`, __ `<lpage>`, __ `<elocation-id>`, and __ `<comment>` elements.
+
+**Action:** Remove the extra instances of these elements. Ensure that the beginning and end of a page range have been tagged as first page and last page respectively, and not both tagged as first/last pages.
 
 ### [err-elem-cit-journal-12] The only elements allowed as children of `<element-citation>` with the publication-type="journal" are: `<person-group>`, `<year>`, `<article-title>`, `<source>`, `<volume>`, `<fpage>`, `<lpage>`, `<elocation-id>`, `<comment>`, and `<pub-id>`. Reference 'bibX' has other elements.
 
+**Action:** Check the XML and remove the extra elements.
+
 ### [err-elem-cit-journal-3-2] An `<article-title>` element in a reference may contain characters and `<italic>`, `<sub>`, and `<sup>`. No other elements are allowed. Reference 'bib_' does not meet this requirement.
+
+**Action:** Remove disallowed formatting (e.g. bold) from the article title.
 
 ### [err-elem-cit-journal-5-1-2] A `<volume>` element within a `<element-citation>` of type 'journal' must contain at least one character and may not contain child elements. Reference 'bib_' has too few characters and/or child elements.
 

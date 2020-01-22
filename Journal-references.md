@@ -5,35 +5,25 @@ Within the reference list, Journal references capture articles published in acad
 
 ## Structure
 
-| Component     | Contains    |     XML   | Required? |
-| ------------- |-------------|---------|:---------:|
+| Component     | Contains    |  XML  | Required? |
+| ------------- |-------------|-------|:---------:|
 | Author list   | The list of authors for the journal article. Can include individuals and group authors. | `<person-group person-group-type="author"><name><surname>Bloggs</surname><given-names></given-names></name><collab>Some group</collab></person-group>` | Yes |
-| Year | The year the article was published. Can include a letter suffix if required to distinguish citations. | <year iso-8601-date="2006">2006</year> | Yes |
-| Article title | The title of the article. Can contain italics, superscript and subscript as required. |  <article-title>TIP47 is a key effector for Rab9 localization</article-title> | Yes |
-
-
-### Mandatory elements
-
-* ` <ref id="bib50">` [reference container with ID used to cite the reference]
-* `<element-citation publication-type="journal">` [element citation tag, indicating this is a structure reference, with reference type attribute]
-* `<person-group person-group-type="author">` [author list container]
-  * `<name>` [individual author name container]
-    * `<surname>` [author surname]
-    * `<given-names>` [author initials]
-  * AND/OR `<collab>` [group author name]
-* `<year>` [publication year; requires attribute iso-8601-date equal to contents of date]
-* `<article-title>` [article title]
-* `<source>` [journal name]
-
-### Optional elements
-
-* `<volume>` [volume]
-* `<fpage>` and `<lpage>` OR `<elocation-id>` [page range OR elocation ID for the article]
-* `<pub-id pub-id-type="doi">` [DOI for the article, if one exists]
-* `<pub-id pub-id-type="pmid">` [PubMed ID for the article, if one exists]
+| Year | The year the article was published. Can include a letter suffix if required to distinguish citations. | `<year iso-8601-date="2006">2006</year>` | Yes |
+| Article title | The title of the article. Can contain italics, superscript and subscript as required. |  `<article-title>TIP47 is a key effector for Rab9 localization</article-title>` | Yes |
+| Journal name | The name of the journal in which the article was published. | `<source>The Journal of Cell Biology</source>` | Yes |
+| Volume | The volume of the journal in which the article was published (if applicable). | `<volume>173</volume>` | No |
+| e-location ID | The e-location identifier for the article (if applicable). | `<elocation-id>e51381</elocation-id>` | No |
+| First page | The page number on which the article starts (if applicable). Some page numbers will be prefixed with letters. | `<fpage>917</fpage>` | No |
+| Last page | The page number on which the article ends (if applicable). Some page numbers will be prefixed with letters. | `<lpage>926</lpage>` | No |
+| DOI | The Digital Object Identifier for the article (if applicable). | `<pub-id pub-id-type="doi">10.1083/jcb.200510010</pub-id>` | No |
+| PMID | The PubMed for the article (if applicable) | `<pub-id pub-id-type="pmid">16769818</pub-id>` | No |
 
 ## Examples
 ### Journal reference with page range.
+Display:
+***
+Aivazian D, Serrano RL, Pfeffer S. 2006. TIP47 is a key effector for Rab9 localization. _The Journal of Cell Biology_ **173**:917–926. DOI:[10.1083/jcb.200510010](https://doi.org/10.1083/jcb.200510010) PMID:[16769818](https://www.ncbi.nlm.nih.gov/pubmed/16769818)
+***
 XML:
 ```
     <ref id="bib1">
@@ -53,11 +43,12 @@ XML:
             <pub-id pub-id-type="pmid">16769818</pub-id>
         </element-citation>
 ```
+
+### Journal reference with eLocation ID.
 Display:
 ***
-Aivazian D, Serrano RL, Pfeffer S. 2006. TIP47 is a key effector for Rab9 localization. _The Journal of Cell Biology_ **173**:917–926. DOI:[10.1083/jcb.200510010](https://doi.org/10.1083/jcb.200510010) PMID:[16769818](https://www.ncbi.nlm.nih.gov/pubmed/16769818)
+Llorca A, Ciceri G, Beattie R, Wong FK, Diana G, Serafeimidou-Pouliou E, Fern&#x00E1;ndez-Otero M, Streicher C, Arnold SJ, Meyer M, Hippenmeyer S, Maravall M, Marin O. 2019. A stochastic framework of neurogenesis underlies the assembly of neocortical cytoarchitecture. _eLife_ **8**:e51381. DOI:[10.7554/eLife.51381](https://doi.org/10.7554/eLife.51381) PMID:[31736464](https://www.ncbi.nlm.nih.gov/pubmed/31736464)
 ***
-### Journal reference with eLocation ID.
 XML:
 ```
     <ref id="bib5">
@@ -88,10 +79,7 @@ XML:
         </element-citation>
     </ref>
 ```
-Display:
-***
-Llorca A, Ciceri G, Beattie R, Wong FK, Diana G, Serafeimidou-Pouliou E, Fern&#x00E1;ndez-Otero M, Streicher C, Arnold SJ, Meyer M, Hippenmeyer S, Maravall M, Marin O. 2019. A stochastic framework of neurogenesis underlies the assembly of neocortical cytoarchitecture. _eLife_ **8**:e51381. DOI:[10.7554/eLife.51381](https://doi.org/10.7554/eLife.51381) PMID:[31736464](https://www.ncbi.nlm.nih.gov/pubmed/31736464)
-***
+
 
 ## Troubleshooting
 List of errors and warnings that can occur, with guidance on how to solve each problem or on when it is OK to let the warning go by and not change anything. Plus cases like spotting unexpanded journal names, title and source running together, problems with group authors etc.

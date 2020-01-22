@@ -108,18 +108,6 @@ List of errors and warnings that can occur, with guidance on how to solve each p
 
 **Action:** Remove the extra volume number(s). Make sure that a page number/eloction ID has not been tagged as a volume by mistake.
 
-### [err-elem-cit-journal-6-5-1] `<lpage>` is only allowed if `<fpage>` is present. Reference 'bib_' has _ `<lpage>` but no `<fpage>`.
-
-**Action:** Look up the article online to identify the appropriate page range information and correct the reference. Check whether the last page present is supposed to be a single first page or an elocation ID.
-
-### [err-elem-cit-journal-6-5-2] `<lpage>` must be larger than `<fpage>`, if present. Reference 'bib_' has first page `<fpage>` = _ but last page `<lpage>` = _.
-
-**Action:** Look up the article online to identify the appropriate page range information and correct the reference.
-
-### [err-elem-cit-journal-6-7] The following elements may not occur more than once in an <element-citation>: <fpage>, <lpage>, `<elocation-id>`, and `<comment>In press</comment>`. Reference 'bib_' has _ `<fpage>`, _ `<lpage>`, _ `<elocation-id>`, and _ `<comment>` elements.
-
-**Action:** Remove the extra instances of these elements. Ensure that the beginning and end of a page range have been tagged as first page and last page respectively, and not both tagged as first/last pages.
-
 ### [err-elem-cit-journal-12] The only elements allowed as children of `<element-citation>` with the publication-type="journal" are: `<person-group>`, `<year>`, `<article-title>`, `<source>`, `<volume>`, `<fpage>`, `<lpage>`, `<elocation-id>`, `<comment>`, and `<pub-id>`. Reference 'bibX' has other elements.
 
 **Action:** Check the XML and remove the extra elements.
@@ -136,17 +124,35 @@ List of errors and warnings that can occur, with guidance on how to solve each p
 
 **Action:** Look the article up online and make sure that the page range is correct. If the article in fact has an elocation ID rather than a page range, remove any first or last pages and retain only this ID. If the article is published, any in press tag should be removed. If the article has not been published, raise an author query to ascertain when it will be released. If this will be more than a few days after publication of the eLife article, remove the page range and retain only 'in press'.
 
+### [err-elem-cit-journal-6-3] If `<elocation-id>` is present, neither `<fpage>` nor `<comment>In press</comment>` may be present. Reference 'bib_' has __ `<elocation-id>` and one of those elements.
+
+**Action:** Look the article up online and make sure that the elocation ID is correct. If the article has a page range instead, remove the elocation ID and retain only first and last page. If the article is published, any in press tag should be removed. If the article has not been published, raise an author query to ascertain when it will be released. If this will be more than a few days after publication of the eLife article, remove the elocation ID and retain only 'in press'.
+
+### [err-elem-cit-journal-6-4] If `<comment>In press</comment>` is present, neither `<fpage>` nor `<elocation-id>` may be present. Reference 'bib_' has one of those elements.
+
+**Action:** Look the article up online and confirm that it is still unpublished. If it has been published, remove the in press tag and confirm that volume, page range/elocation ID are correct. If the article has not been published, raise an author query to ascertain when it will be released. If this will be more than a few days after publication of the eLife article, remove the page range/elocation ID and retain only 'in press'.
+
+### [err-elem-cit-journal-6-5-1] `<lpage>` is only allowed if `<fpage>` is present. Reference 'bib_' has _ `<lpage>` but no `<fpage>`.
+
+**Action:** Look up the article online to identify the appropriate page range information and correct the reference. Check whether the last page present is supposed to be a single first page or an elocation ID.
+
+### [err-elem-cit-journal-6-5-2] `<lpage>` must be larger than `<fpage>`, if present. Reference 'bib_' has first page `<fpage>` = _ but last page `<lpage>` = _.
+
+**Action:** Look up the article online to identify the appropriate page range information and correct the reference.
+
+### [err-elem-cit-journal-6-7] The following elements may not occur more than once in an <element-citation>: <fpage>, <lpage>, `<elocation-id>`, and `<comment>In press</comment>`. Reference 'bib_' has _ `<fpage>`, _ `<lpage>`, _ `<elocation-id>`, and _ `<comment>` elements.
+
+**Action:** Remove the extra instances of these elements. Ensure that the beginning and end of a page range have been tagged as first page and last page respectively, and not both tagged as first/last pages.
+
 ### [err-elem-cit-journal-6-6] If the content of `<fpage>` begins with a letter, then the content of `<lpage>` must begin with the same letter. Reference 'bib_' does not.
 
 **Action:** Update the last page to start with the same letter(s) as the first page.
 
-### [err-elem-cit-journal-6-3] If `<elocation-id>` is present, neither `<fpage>` nor `<comment>In press</comment>` may be present. Reference 'bib_' has __ `<elocation-id>` and one of those elements.
+### [err-elem-cit-journal-13] Comment elements with content other than 'In press' are not allowed. Reference 'bibX' has such a `<comment>` element.
 
-[err-elem-cit-journal-6-4] If `<comment>In press</comment>` is present, neither `<fpage>` nor `<elocation-id>` may be present. Reference 'bibX' has one of those elements.
+**Action:** If the comment element contains relevant bibliographic information (article title, journal name, volume etc) move this to the correct elements and remove the comment. If the comment contains a variant on in press ('in production', 'forthcoming' etc), correct this to in press and raise an author query to confirm this. If the comment contains pre-acceptance text ('in preparation', 'under review' etc), raise an author query to ask whether the article is now in press. If so, update the reference to use the correct in press tag. If not, the reference will need to be removed from the reference list and mention in the text as e.g. 'Smith et al., in preparation'.
 
-[err-elem-cit-journal-13] Comment elements with content other than 'In press' are not allowed. Reference 'bibX' has such a `<comment>` element.
-
-[err-elem-cit-journal-10] If `<pub-id pub-id-type="pmid">` is present, the content must be all numeric. The content of `<pub-id pub-id-type="pmid">` in Reference 'bibX' is XXXX.
+[err-elem-cit-journal-10] If `<pub-id pub-id-type="pmid">` is present, the content must be all numeric. The content of `<pub-id pub-id-type="pmid">` in Reference 'bib_' is XXXX.
 
 [err-elem-cit-journal-9-1] Each `<pub-id>`, if present in a journal reference, must have a @pub-id-type of either "doi" or "pmid". The pub-id-type attribute on `<pub-id>` in Reference 'bibX' is XXXX.
 

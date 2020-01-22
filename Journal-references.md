@@ -102,9 +102,15 @@ List of errors and warnings that can occur, with guidance on how to solve each p
 
 ### [err-elem-cit-journal-4-2-2] A `<source>` element within a <element-citation> of type 'journal' may not contain child elements. Reference 'bib_' has disallowed child elements.
 
+**Action:** Check that formatting elements have not been introduced into the journal name (e.g. bold formatting). Delete the current contents of this field and past in an unformatted version of the journal name.
+
 ### [err-elem-cit-journal-5-1-3] There may be no more than one <volume> element within a `<element-citation>` of type 'journal'. Reference 'bib_' has X `<volume>` elements.
 
+**Action:** Remove the extra volume number(s). Make sure that a page number/eloction ID has not been tagged as a volume by mistake.
+
 ### [err-elem-cit-journal-6-5-1] `<lpage>` is only allowed if `<fpage>` is present. Reference 'bib_' has _ `<lpage>` but no `<fpage>`.
+
+**Action:**
 
 ### [err-elem-cit-journal-6-5-2] `<lpage>` must be larger than `<fpage>`, if present. Reference 'bib_' has first page `<fpage>` = '__' but last page `<lpage>` = '__'.
 

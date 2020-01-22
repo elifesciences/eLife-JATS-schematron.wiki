@@ -104,7 +104,7 @@ List of errors and warnings that can occur, with guidance on how to solve each p
 
 **Action:** Check that formatting elements have not been introduced into the journal name (e.g. bold formatting). Delete the current contents of this field and past in an unformatted version of the journal name.
 
-### [err-elem-cit-journal-5-1-3] There may be no more than one <volume> element within a `<element-citation>` of type 'journal'. Reference 'bib_' has X `<volume>` elements.
+### [err-elem-cit-journal-5-1-3] There may be no more than one <volume> element within a `<element-citation>` of type 'journal'. Reference 'bib_' has _ `<volume>` elements.
 
 **Action:** Remove the extra volume number(s). Make sure that a page number/eloction ID has not been tagged as a volume by mistake.
 
@@ -112,11 +112,11 @@ List of errors and warnings that can occur, with guidance on how to solve each p
 
 **Action:** Look up the article online to identify the appropriate page range information and correct the reference. Check whether the last page present is supposed to be a single first page or an elocation ID.
 
-### [err-elem-cit-journal-6-5-2] `<lpage>` must be larger than `<fpage>`, if present. Reference 'bib_' has first page `<fpage>` = '__' but last page `<lpage>` = '__'.
+### [err-elem-cit-journal-6-5-2] `<lpage>` must be larger than `<fpage>`, if present. Reference 'bib_' has first page `<fpage>` = _ but last page `<lpage>` = _.
 
 **Action:** Look up the article online to identify the appropriate page range information and correct the reference.
 
-### [err-elem-cit-journal-6-7] The following elements may not occur more than once in an <element-citation>: <fpage>, <lpage>, `<elocation-id>`, and `<comment>In press</comment>`. Reference 'bib_' has __ `<fpage>`, __ `<lpage>`, __ `<elocation-id>`, and __ `<comment>` elements.
+### [err-elem-cit-journal-6-7] The following elements may not occur more than once in an <element-citation>: <fpage>, <lpage>, `<elocation-id>`, and `<comment>In press</comment>`. Reference 'bib_' has _ `<fpage>`, _ `<lpage>`, _ `<elocation-id>`, and _ `<comment>` elements.
 
 **Action:** Remove the extra instances of these elements. Ensure that the beginning and end of a page range have been tagged as first page and last page respectively, and not both tagged as first/last pages.
 
@@ -130,9 +130,15 @@ List of errors and warnings that can occur, with guidance on how to solve each p
 
 ### [err-elem-cit-journal-5-1-2] A `<volume>` element within a `<element-citation>` of type 'journal' must contain at least one character and may not contain child elements. Reference 'bib_' has too few characters and/or child elements.
 
-### [err-elem-cit-journal-6-2] If `<fpage>` is present, neither `<elocation-id>` nor `<comment>In press</comment>` may be present. Reference 'bibX' has _ `<fpage>` and one of those elements.
+**Action:** Check that the volume field has something in it and make sure that it does not contain any formatting (bold, italic, subscript etc).
+
+### [err-elem-cit-journal-6-2] If `<fpage>` is present, neither `<elocation-id>` nor `<comment>In press</comment>` may be present. Reference 'bib_' has _ `<fpage>` and one of those elements.
+
+**Action:** Look the article up online and make sure that the page range is correct. If the article in fact has an elocation ID rather than a page range, remove any first or last pages and retain only this ID. If the article is published, any in press tag should be removed. If the article has not been published, raise an author query to ascertain when it will be released. If this will be more than a few days after publication of the eLife article, remove the page range and retain only 'in press'.
 
 ### [err-elem-cit-journal-6-6] If the content of `<fpage>` begins with a letter, then the content of `<lpage>` must begin with the same letter. Reference 'bib_' does not.
+
+**Action:** Update the last page to start with the same letter(s) as the first page.
 
 ### [err-elem-cit-journal-6-3] If `<elocation-id>` is present, neither `<fpage>` nor `<comment>In press</comment>` may be present. Reference 'bib_' has __ `<elocation-id>` and one of those elements.
 

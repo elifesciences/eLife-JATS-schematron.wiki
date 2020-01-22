@@ -152,11 +152,17 @@ List of errors and warnings that can occur, with guidance on how to solve each p
 
 **Action:** If the comment element contains relevant bibliographic information (article title, journal name, volume etc) move this to the correct elements and remove the comment. If the comment contains a variant on in press ('in production', 'forthcoming' etc), correct this to in press and raise an author query to confirm this. If the comment contains pre-acceptance text ('in preparation', 'under review' etc), raise an author query to ask whether the article is now in press. If so, update the reference to use the correct in press tag. If not, the reference will need to be removed from the reference list and mention in the text as e.g. 'Smith et al., in preparation'.
 
-[err-elem-cit-journal-10] If `<pub-id pub-id-type="pmid">` is present, the content must be all numeric. The content of `<pub-id pub-id-type="pmid">` in Reference 'bib_' is XXXX.
+### [err-elem-cit-journal-10] If `<pub-id pub-id-type="pmid">` is present, the content must be all numeric. The content of `<pub-id pub-id-type="pmid">` in Reference 'bib_' is ____.
 
-[err-elem-cit-journal-9-1] Each `<pub-id>`, if present in a journal reference, must have a @pub-id-type of either "doi" or "pmid". The pub-id-type attribute on `<pub-id>` in Reference 'bibX' is XXXX.
+**Action:** PubMed IDs should only contain numbers. If there are letters as well, it means the ID has been captured incorrectly.
 
-ref bibX references an organism - 'XXXXXXXXXX' - but there is no italic element with that correct capitalisation or spacing.
+### [err-elem-cit-journal-9-1] Each `<pub-id>`, if present in a journal reference, must have a @pub-id-type of either "doi" or "pmid". The pub-id-type attribute on `<pub-id>` in Reference 'bib_' is ____.
+
+**Action:** Remove any pub-ids that are not a DOI or a PubMed ID.
+
+### ref bibX references an organism - '___________' - but there is no italic element with that correct capitalisation or spacing.
+
+**Action:** In research content, messages about the italicisation of species names in references do not need to be acted upon unless the author has specifically requested that this be updated. In feature content, the indicated species names should be italicised.
 
 XXX contains an organism - 'X. laevis' - but there is no italic element with that correct capitalisation or spacing.
 

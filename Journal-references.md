@@ -164,13 +164,21 @@ List of errors and warnings that can occur, with guidance on how to solve each p
 
 **Action:** In research content, messages about the italicisation of species names in references do not need to be acted upon unless the author has specifically requested that this be updated. In feature content, the indicated species names should be italicised.
 
-XXX contains an organism - 'X. laevis' - but there is no italic element with that correct capitalisation or spacing.
+### XXX contains an organism - 'X. laevis' - but there is no italic element with that correct capitalisation or spacing.
 
-ref 'bibX' contains XXXXX. 'PLOS' should be upper-case.
+###ref 'bibX' contains XXXXX. 'PLOS' should be upper-case.
 
-ref 'bibX' contains . 'PLOS ONE' should be upper-case.
+**Action:** Apply the correct capitalisation.
 
-ref 'bibX' has the doi for 'PNAS' but the title is , which is incorrect.
+**Example:** "Plos; PLoS; Plos Biology, PLoS Medicine" change to "PLOS, PLOS, PLOS Biology, PLOS Medicine"
+
+### ref 'bibX' contains . 'PLOS ONE' should be upper-case.
+
+**Action:** Apply the correct capitalisation.
+
+**Example: "Plos one; PLoS One; PLOS One" change all to "PLOS ONE"
+
+### ref 'bibX' has the doi for 'PNAS' but the title is ___, which is incorrect.
 
 ref 'bibX' contains . 'RNA' should be upper-case.
 

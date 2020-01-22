@@ -84,7 +84,7 @@ XML:
 ## Troubleshooting
 List of errors and warnings that can occur, with guidance on how to solve each problem or on when it is OK to let the warning go by and not change anything. Plus cases like spotting unexpanded journal names, title and source running together, problems with group authors etc.
 
-### [err-elem-cit-journal-2-1] Each `<element-citation>` of type 'journal' must contain one and only one <person-group> element. Reference 'bib_' has <person-group> elements.
+### [err-elem-cit-journal-2-1] Each `<element-citation>` of type 'journal' must contain one and only one `<person-group>` element. Reference 'bib_' has `<person-group>` elements.
 
 **Action:** If there is no author list present, one will need to be added to the reference. Look the article up online if possible; otherwise raise an author query on the proof for the missing information. In cases where no author is given, 'Anon' will most likely need to be added as a `<collab>`. Alternatively, if the article is considered an editorial piece, use the name of the journal as the `<collab>`.
 

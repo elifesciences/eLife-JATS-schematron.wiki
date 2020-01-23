@@ -61,7 +61,7 @@ Welcome to the eLife-JATS-schematron wiki!
 * Equations
 * RRIDs
 * Body assets
-  * Figures
+  * [[Figures|Figures]]
     * Figure supplements
     * Video supplements
     * Figure source data/code

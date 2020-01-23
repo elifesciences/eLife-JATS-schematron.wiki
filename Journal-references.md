@@ -160,31 +160,39 @@ List of errors and warnings that can occur, with guidance on how to solve each p
 
 **Action:** Remove any pub-ids that are not a DOI or a PubMed ID.
 
-### ref bibX references an organism - '___________' - but there is no italic element with that correct capitalisation or spacing.
+### ref bib_ references an organism - '___________' - but there is no italic element with that correct capitalisation or spacing.
 
 **Action:** In research content, messages about the italicisation of species names in references do not need to be acted upon unless the author has specifically requested that this be updated. In feature content, the indicated species names should be italicised.
 
 ### XXX contains an organism - 'X. laevis' - but there is no italic element with that correct capitalisation or spacing.
 
-###ref 'bibX' contains XXXXX. 'PLOS' should be upper-case.
+###ref 'bib_' contains ______. 'PLOS' should be upper-case.
 
 **Action:** Apply the correct capitalisation.
 
 **Example:** "Plos; PLoS; Plos Biology, PLoS Medicine" change to "PLOS, PLOS, PLOS Biology, PLOS Medicine"
 
-### ref 'bibX' contains . 'PLOS ONE' should be upper-case.
+### ref 'bib_' contains . 'PLOS ONE' should be upper-case.
 
 **Action:** Apply the correct capitalisation.
 
 **Example: "Plos one; PLoS One; PLOS One" change all to "PLOS ONE"
 
-### ref 'bibX' has the doi for 'PNAS' but the title is ___, which is incorrect.
+### ref 'bib_' has the doi for 'PNAS' but the title is ___, which is incorrect.
 
-ref 'bibX' contains . 'RNA' should be upper-case.
+**Action:** Make sure that the article title corresponds to that found by following the DOI. Change the journal name to PNAS.
 
-ref 'bibX' contains . 'BMJ' should be upper-case.
+**Example:** "Proceedings of the National Academy of Sciences, Proceedings of the National Academy of Sciences of the United States of America" should be changed to "PNAS"
 
-ref 'bibX' has the doi for 'G3' but the title is - it should be either 'G3: Genes|Genomes|Genetics' or 'G3: Genes, Genomes, Genetics'.
+### ref 'bib_' contains . 'RNA' should be upper-case.
+
+**Action:** Ensure RNA is capitalised.
+
+### ref 'bib_' contains . 'BMJ' should be upper-case.
+
+**Action:** Ensure BMJ is capitalised.
+
+ref 'bib_' has the doi for 'G3' but the title is - it should be either 'G3: Genes|Genomes|Genetics' or 'G3: Genes, Genomes, Genetics'.
 
 ref 'bibX' appears to contain the text 'amp', is this a broken ampersand?
 

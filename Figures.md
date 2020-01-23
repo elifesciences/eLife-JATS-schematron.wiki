@@ -1,4 +1,4 @@
-This is a page about XXXXXX. If you want to know about XXXXX instead, please go [here]().
+This is a page about Figures.
 
 # Description
 Briefly describe the thing this page is about

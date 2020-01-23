@@ -1,9 +1,9 @@
 This is a page about entries for journals in the [reference list](https://github.com/elifesciences/eLife-JATS-schematron/wiki/References). If you want to know about how to cite references in the text instead, please go [here]().
 
-## Description
+# Description
 Within the reference list, Journal references capture articles published in academic journals, usually consisting of an author list, a year of publication, an article title, a journal name, a volume and a page-range or eLocation ID.
 
-## Structure
+# Structure
 
 | Component     | Contains    |  XML  | Required? |
 | ------------- |-------------|-------|:---------:|
@@ -18,8 +18,8 @@ Within the reference list, Journal references capture articles published in acad
 | DOI | The Digital Object Identifier for the article (if applicable). | `<pub-id pub-id-type="doi">10.1083/jcb.200510010</pub-id>` | No |
 | PMID | The PubMed for the article (if applicable) | `<pub-id pub-id-type="pmid">16769818</pub-id>` | No |
 
-## Examples
-### Journal reference with page range.
+# Examples
+## Journal reference with page range.
 Display:
 ***
 Aivazian D, Serrano RL, Pfeffer S. 2006. TIP47 is a key effector for Rab9 localization. _The Journal of Cell Biology_ **173**:917–926. DOI:[10.1083/jcb.200510010](https://doi.org/10.1083/jcb.200510010) PMID:[16769818](https://www.ncbi.nlm.nih.gov/pubmed/16769818)
@@ -81,10 +81,22 @@ XML:
 ```
 
 
-## Troubleshooting
-List of errors and warnings that can occur, with guidance on how to solve each problem or on when it is OK to let the warning go by and not change anything. Plus cases like spotting unexpanded journal names, title and source running together, problems with group authors etc.
+# Troubleshooting
 
-### [err-elem-cit-journal-2-1] Each `<element-citation>` of type 'journal' must contain one and only one `<person-group>` element. Reference 'bib_' has `<person-group>` elements.
+## General advice
+
+* Elements for a journal reference should be added in the order in which they will be displayed: Authors, Year, Article title, Journal name, Volume, eLocation ID OR First page, Last page, DOI.
+* Group authors should be placed in the order in which they appear in the original source. An author list can be a mix of both individual and group authors e.g. Smith J, Jones T, National Institutes of Health, Bloggs J, . . .
+* Watch out for unexpanded journal names when trying to validate them. Sometimes, the authors may have provided the contracted version of the journal name, e.g. 'Mol Biol Evo' for 'Molecular Biology and Evolution' (they will likely take this from a source like PubMed which shows the contracted version by default). If this is no expanded to the full version of the name, the validator may not be able to pick up the reference correctly to assign DOI/PMID.
+* Watch out for journal names being run on to the end of article titles. This is often caught by the schematron rules but in some cases, it may not be.
+
+
+## Schematron
+The following rules apply to Journal references:
+
+### [err-elem-cit-journal-2-1]
+
+**Rule:** Each `<element-citation>` of type 'journal' must contain one and only one `<person-group>` element. Reference 'bib_' has `<person-group>` elements.
 
 **Action:** If there is no author list present, one will need to be added to the reference. Look the article up online if possible; otherwise raise an author query on the proof for the missing information. In cases where no author is given, 'Anon' will most likely need to be added as a `<collab>`. Alternatively, if the article is considered an editorial piece, use the name of the journal as the `<collab>`.
 

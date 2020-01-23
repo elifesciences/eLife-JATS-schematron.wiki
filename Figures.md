@@ -1,9 +1,14 @@
-This is a page about Figures.
-
 # Description
-Briefly describe the thing this page is about
+This page is about figures associated with articles. Most articles will have figures and figure supplements, and some will also have videos, video supplements and source data or source code. 
 
-# Structure
+# Image files
+Each figure and figure supplement should be checked to ensure that they are of good quality. If an image has especially poor resolution or the text is illegible, the author should be asked to provide a higher resolution version.
+Please alert Production if any figures or figure supplements consist only of tables. This is strongly discouraged and we may need to contact the authors to request changing these to main tables, supplementary files or source data.
+Image files containing multiple pages are not allowed. The author must be queried to supply the image as a single page or to split the individual pages up into separate figures or figure supplements.
+If the authors have included unlabeled images in their article file that do not correspond to the main figures, a query should be raised with eLife Production to determine how to treat these images. In most cases, these images will need to be treated as chemical structures or schema.
+
+# Accompanying text
+
 What is allowed for each part/element in this item. Crosscheck against the protocol documents in [this folder](https://drive.google.com/drive/folders/0B2wDI5EMHiJ-UzctZnVBdWFwbzA).
 
 | Component     | Contains    |  XML  | Required? |

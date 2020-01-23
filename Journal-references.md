@@ -192,13 +192,17 @@ List of errors and warnings that can occur, with guidance on how to solve each p
 
 **Action:** Ensure BMJ is capitalised.
 
-ref 'bib_' has the doi for 'G3' but the title is - it should be either 'G3: Genes|Genomes|Genetics' or 'G3: Genes, Genomes, Genetics'.
+### ref 'bib_' has the doi for 'G3' but the title is __ - it should be either 'G3: Genes|Genomes|Genetics' or 'G3: Genes, Genomes, Genetics'.
 
-ref 'bibX' appears to contain the text 'amp', is this a broken ampersand?
+**Action:** Due to an issue with how G3 supplies its data to PubMed/Crossref, the title will sometimes have the unicode character replacing the ':'. This will need to be corrected to the proper character.
 
-ref 'bibX' has a source title '' which must be incorrect.
+**Example:** "" should be changed to "G3: Genes|Genomes|Genetics, G3: Genes, Genomes, Genetics".
 
-Journal ref 'bibX' has a source title '' which must be incorrect. It should be a data or software type reference.
+### ref 'bib_' appears to contain the text 'amp', is this a broken ampersand?
+
+### ref 'bib_' has a source title '' which must be incorrect.
+
+Journal ref 'bib_' has a source title '' which must be incorrect. It should be a data or software type reference.
 
 XXX element contains the replacement character '�' which is unallowed -
 

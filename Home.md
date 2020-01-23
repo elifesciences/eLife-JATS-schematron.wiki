@@ -113,3 +113,4 @@ Welcome to the eLife-JATS-schematron wiki!
 * Latin terms
 * Species names
 * Country names
+* Allowed assets?

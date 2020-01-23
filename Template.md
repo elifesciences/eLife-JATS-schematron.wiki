@@ -42,3 +42,7 @@ List of errors and warnings that can occur, with guidance on how to solve each p
 
 ### Rule 2
 **Action:** What you should do if this rule fires.
+
+## Further reading and links
+
+Where applicable, give links to related pages and external sites.

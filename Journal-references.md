@@ -100,75 +100,110 @@ The following rules apply to Journal references:
 
 **Action:** If there is no author list present, one will need to be added to the reference. Look the article up online if possible; otherwise raise an author query on the proof for the missing information. In cases where no author is given, 'Anon' will most likely need to be added as a `<collab>`. Alternatively, if the article is considered an editorial piece, use the name of the journal as the `<collab>`.
 
-### [err-elem-cit-journal-2-2] Each `<element-citation>` of type 'journal' must contain one <person-group> with the attribute person-group-type 'author'. Reference 'bib_' has a `<person-group>` type of '_____'.
+### [err-elem-cit-journal-2-2]
+
+**Rule:** Each `<element-citation>` of type 'journal' must contain one <person-group> with the attribute person-group-type 'author'. Reference 'bib_' has a `<person-group>` type of '_____'.
 
 **Action:** Remove the extra non-author `<person-group>`. Editors are never listed for journal references.
 
-### [err-elem-cit-journal-3-1] Each `<element-citation>` of type 'journal' must contain one and only one `<article-title>` element. Reference 'bib_' has _ <article-title> elements.
+### [err-elem-cit-journal-3-1]
+**Rule:** Each `<element-citation>` of type 'journal' must contain one and only one `<article-title>` element. Reference 'bib_' has _ <article-title> elements.
 
 **Action:** Identify and add in the article title. If the authors have not provided this information but have given other bibliographic details (e.g. journal, volume, page range or elocation ID) it may be possible to search for the article online. This is especially easy if they have given the DOI! If there are not enough details to find the article, raise an author query to ask for the missing title.
 
-### [err-elem-cit-journal-4-1] Each `<element-citation>` of type 'journal' must contain one and only one <source> element. Reference 'bib_' has _ `<source>` elements.
+### [err-elem-cit-journal-4-1]
+
+**Rule:** Each `<element-citation>` of type 'journal' must contain one and only one <source> element. Reference 'bib_' has _ `<source>` elements.
 
 **Action:** Identify and add in the journal name. Check that the journal name has not been accidentally captured as part of the article title. If the authors have not provided this information but have given other bibliographic details (e.g. article title, volume, page range or elocation ID) it may be possible to search for the article online. This is especially easy if they have given the DOI! If there are not enough details to find the article, raise an author query to ask for the missing journal name.
 
-### [err-elem-cit-journal-4-2-2] A `<source>` element within a <element-citation> of type 'journal' may not contain child elements. Reference 'bib_' has disallowed child elements.
+### [err-elem-cit-journal-4-2-2]
+
+**Rule:** A `<source>` element within a <element-citation> of type 'journal' may not contain child elements. Reference 'bib_' has disallowed child elements.
 
 **Action:** Check that formatting elements have not been introduced into the journal name (e.g. bold formatting). Delete the current contents of this field and past in an unformatted version of the journal name.
 
-### [err-elem-cit-journal-5-1-3] There may be no more than one <volume> element within a `<element-citation>` of type 'journal'. Reference 'bib_' has _ `<volume>` elements.
+### [err-elem-cit-journal-5-1-3]
+
+**Rule:** There may be no more than one <volume> element within a `<element-citation>` of type 'journal'. Reference 'bib_' has _ `<volume>` elements.
 
 **Action:** Remove the extra volume number(s). Make sure that a page number/eloction ID has not been tagged as a volume by mistake.
 
-### [err-elem-cit-journal-12] The only elements allowed as children of `<element-citation>` with the publication-type="journal" are: `<person-group>`, `<year>`, `<article-title>`, `<source>`, `<volume>`, `<fpage>`, `<lpage>`, `<elocation-id>`, `<comment>`, and `<pub-id>`. Reference 'bibX' has other elements.
+### [err-elem-cit-journal-12]
+
+**Rule:** The only elements allowed as children of `<element-citation>` with the publication-type="journal" are: `<person-group>`, `<year>`, `<article-title>`, `<source>`, `<volume>`, `<fpage>`, `<lpage>`, `<elocation-id>`, `<comment>`, and `<pub-id>`. Reference 'bibX' has other elements.
 
 **Action:** Check the XML and remove the extra elements.
 
-### [err-elem-cit-journal-3-2] An `<article-title>` element in a reference may contain characters and `<italic>`, `<sub>`, and `<sup>`. No other elements are allowed. Reference 'bib_' does not meet this requirement.
+### [err-elem-cit-journal-3-2]
+
+**Rule:** An `<article-title>` element in a reference may contain characters and `<italic>`, `<sub>`, and `<sup>`. No other elements are allowed. Reference 'bib_' does not meet this requirement.
 
 **Action:** Remove disallowed formatting (e.g. bold) from the article title.
 
-### [err-elem-cit-journal-5-1-2] A `<volume>` element within a `<element-citation>` of type 'journal' must contain at least one character and may not contain child elements. Reference 'bib_' has too few characters and/or child elements.
+### [err-elem-cit-journal-5-1-2]
+
+**Rule:** A `<volume>` element within a `<element-citation>` of type 'journal' must contain at least one character and may not contain child elements. Reference 'bib_' has too few characters and/or child elements.
 
 **Action:** Check that the volume field has something in it and make sure that it does not contain any formatting (bold, italic, subscript etc).
 
-### [err-elem-cit-journal-6-2] If `<fpage>` is present, neither `<elocation-id>` nor `<comment>In press</comment>` may be present. Reference 'bib_' has _ `<fpage>` and one of those elements.
+### [err-elem-cit-journal-6-2]
+
+**Rule:** If `<fpage>` is present, neither `<elocation-id>` nor `<comment>In press</comment>` may be present. Reference 'bib_' has _ `<fpage>` and one of those elements.
 
 **Action:** Look the article up online and make sure that the page range is correct. If the article in fact has an elocation ID rather than a page range, remove any first or last pages and retain only this ID. If the article is published, any in press tag should be removed. If the article has not been published, raise an author query to ascertain when it will be released. If this will be more than a few days after publication of the eLife article, remove the page range and retain only 'in press'.
 
-### [err-elem-cit-journal-6-3] If `<elocation-id>` is present, neither `<fpage>` nor `<comment>In press</comment>` may be present. Reference 'bib_' has __ `<elocation-id>` and one of those elements.
+### [err-elem-cit-journal-6-3]
+
+**Rule:** If `<elocation-id>` is present, neither `<fpage>` nor `<comment>In press</comment>` may be present. Reference 'bib_' has __ `<elocation-id>` and one of those elements.
 
 **Action:** Look the article up online and make sure that the elocation ID is correct. If the article has a page range instead, remove the elocation ID and retain only first and last page. If the article is published, any in press tag should be removed. If the article has not been published, raise an author query to ascertain when it will be released. If this will be more than a few days after publication of the eLife article, remove the elocation ID and retain only 'in press'.
 
-### [err-elem-cit-journal-6-4] If `<comment>In press</comment>` is present, neither `<fpage>` nor `<elocation-id>` may be present. Reference 'bib_' has one of those elements.
+### [err-elem-cit-journal-6-4]
+
+**Rule:** If `<comment>In press</comment>` is present, neither `<fpage>` nor `<elocation-id>` may be present. Reference 'bib_' has one of those elements.
 
 **Action:** Look the article up online and confirm that it is still unpublished. If it has been published, remove the in press tag and confirm that volume, page range/elocation ID are correct. If the article has not been published, raise an author query to ascertain when it will be released. If this will be more than a few days after publication of the eLife article, remove the page range/elocation ID and retain only 'in press'.
 
-### [err-elem-cit-journal-6-5-1] `<lpage>` is only allowed if `<fpage>` is present. Reference 'bib_' has _ `<lpage>` but no `<fpage>`.
+### [err-elem-cit-journal-6-5-1]
+
+**Rule:** `<lpage>` is only allowed if `<fpage>` is present. Reference 'bib_' has _ `<lpage>` but no `<fpage>`.
 
 **Action:** Look up the article online to identify the appropriate page range information and correct the reference. Check whether the last page present is supposed to be a single first page or an elocation ID.
 
-### [err-elem-cit-journal-6-5-2] `<lpage>` must be larger than `<fpage>`, if present. Reference 'bib_' has first page `<fpage>` = _ but last page `<lpage>` = _.
+### [err-elem-cit-journal-6-5-2]
+
+**Rule:** `<lpage>` must be larger than `<fpage>`, if present. Reference 'bib_' has first page `<fpage>` = _ but last page `<lpage>` = _.
 
 **Action:** Look up the article online to identify the appropriate page range information and correct the reference.
 
-### [err-elem-cit-journal-6-7] The following elements may not occur more than once in an <element-citation>: <fpage>, <lpage>, `<elocation-id>`, and `<comment>In press</comment>`. Reference 'bib_' has _ `<fpage>`, _ `<lpage>`, _ `<elocation-id>`, and _ `<comment>` elements.
+### [err-elem-cit-journal-6-7]
+
+**Rule:** The following elements may not occur more than once in an <element-citation>: <fpage>, <lpage>, `<elocation-id>`, and `<comment>In press</comment>`. Reference 'bib_' has _ `<fpage>`, _ `<lpage>`, _ `<elocation-id>`, and _ `<comment>` elements.
 
 **Action:** Remove the extra instances of these elements. Ensure that the beginning and end of a page range have been tagged as first page and last page respectively, and not both tagged as first/last pages.
 
-### [err-elem-cit-journal-6-6] If the content of `<fpage>` begins with a letter, then the content of `<lpage>` must begin with the same letter. Reference 'bib_' does not.
+### [err-elem-cit-journal-6-6]
+
+**Rule:** If the content of `<fpage>` begins with a letter, then the content of `<lpage>` must begin with the same letter. Reference 'bib_' does not.
 
 **Action:** Update the last page to start with the same letter(s) as the first page.
 
-### [err-elem-cit-journal-13] Comment elements with content other than 'In press' are not allowed. Reference 'bibX' has such a `<comment>` element.
+### [err-elem-cit-journal-13]
+
+**Rule:** Comment elements with content other than 'In press' are not allowed. Reference 'bibX' has such a `<comment>` element.
 
 **Action:** If the comment element contains relevant bibliographic information (article title, journal name, volume etc) move this to the correct elements and remove the comment. If the comment contains a variant on in press ('in production', 'forthcoming' etc), correct this to in press and raise an author query to confirm this. If the comment contains pre-acceptance text ('in preparation', 'under review' etc), raise an author query to ask whether the article is now in press. If so, update the reference to use the correct in press tag. If not, the reference will need to be removed from the reference list and mention in the text as e.g. 'Smith et al., in preparation'.
 
-### [err-elem-cit-journal-10] If `<pub-id pub-id-type="pmid">` is present, the content must be all numeric. The content of `<pub-id pub-id-type="pmid">` in Reference 'bib_' is ____.
+### [err-elem-cit-journal-10]
+
+**Rule:** If `<pub-id pub-id-type="pmid">` is present, the content must be all numeric. The content of `<pub-id pub-id-type="pmid">` in Reference 'bib_' is ____.
 
 **Action:** PubMed IDs should only contain numbers. If there are letters as well, it means the ID has been captured incorrectly.
 
-### [err-elem-cit-journal-9-1] Each `<pub-id>`, if present in a journal reference, must have a @pub-id-type of either "doi" or "pmid". The pub-id-type attribute on `<pub-id>` in Reference 'bib_' is ____.
+### [err-elem-cit-journal-9-1]
+
+**Rule:** Each `<pub-id>`, if present in a journal reference, must have a @pub-id-type of either "doi" or "pmid". The pub-id-type attribute on `<pub-id>` in Reference 'bib_' is ____.
 
 **Action:** Remove any pub-ids that are not a DOI or a PubMed ID.
 

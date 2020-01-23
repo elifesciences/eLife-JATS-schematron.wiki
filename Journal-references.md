@@ -1,4 +1,4 @@
-This is a page about entries for journals in the [reference list](https://github.com/elifesciences/eLife-JATS-schematron/wiki/References). If you want to know about how to cite references in the text, please go _here_.
+This is a page about entries for journals in the [reference list](https://github.com/elifesciences/eLife-JATS-schematron/wiki/References). If you want to know about how to cite references in the text instead, please go [here]().
 
 ## Description
 Within the reference list, Journal references capture articles published in academic journals, usually consisting of an author list, a year of publication, an article title, a journal name, a volume and a page-range or eLocation ID.
@@ -166,7 +166,7 @@ List of errors and warnings that can occur, with guidance on how to solve each p
 
 ### XXX contains an organism - 'X. laevis' - but there is no italic element with that correct capitalisation or spacing.
 
-###ref 'bib_' contains ______. 'PLOS' should be upper-case.
+### ref 'bib_' contains ______. 'PLOS' should be upper-case.
 
 **Action:** Apply the correct capitalisation.
 

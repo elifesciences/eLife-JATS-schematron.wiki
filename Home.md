@@ -107,3 +107,8 @@ Welcome to the eLife-JATS-schematron wiki!
   * Report
   * Software
   * Thesis
+
+# Article style
+
+* Latin terms
+* Species names

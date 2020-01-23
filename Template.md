@@ -36,6 +36,11 @@ XML:
 
 ## General advice
 
+* A list
+* Of general points
+* To be aware of
+* And any specific quirks/issues
+* That a user will need to address
 
 ## Schematron
 List of errors and warnings that can occur, with guidance on how to solve each problem or on when it is OK to let the warning go by and not change anything.

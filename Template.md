@@ -4,6 +4,7 @@ This is a page about XXXXXX. If you want to know about XXXXX instead, please go 
 Briefly describe the thing this page is about
 
 # Structure
+What is allowed for each part/element in this item. Crosscheck against the protocol documents in [this folder](https://drive.google.com/drive/folders/0B2wDI5EMHiJ-UzctZnVBdWFwbzA).
 
 | Component     | Contains    |  XML  | Required? |
 | ------------- |-------------|-------|:---------:|

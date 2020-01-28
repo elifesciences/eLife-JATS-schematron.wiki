@@ -138,6 +138,11 @@ The following rules apply to figures:
 
 **Action:** What you should do if this rule fires.
 
+### ID2
+**Rule:** Caption for Figure X contains what looks like a lower case letter at the start of a sentence.
+
+**Action:** What you should do if this rule fires.
+
 # Further reading and links
 
 Where applicable, give links to related pages and external sites.

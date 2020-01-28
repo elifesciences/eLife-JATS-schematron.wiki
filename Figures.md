@@ -10,6 +10,17 @@ Please alert Production if any figures or figure supplements consist only of tab
 Image files containing multiple pages are not allowed. The author must be queried to supply the image as a single page or to split the individual pages up into separate figures or figure supplements.
 If the authors have included unlabeled images in their article file that do not correspond to the main figures, a query should be raised with eLife Production to determine how to treat these images. In most cases, these images will need to be treated as chemical structures or schema.
 
+# Figures in the PDF
+
+In the PDF version of eLife articles for research content, there are three allowed sizings for figure blocks (the space into which a figure should be fitted):
+
+1. Full page width, across the text column and the gutter
+2. Column width, across just the width of the text column
+3. Half-column width, occupying the left 50% of the width of the text column, with the text flowing around the image block on the right
+
+In each case, the legend should be the same width as the image block and the figure should occupy as much as the available space as possible, left aligned but preferably with little to no whitespace on the right. If the image is particularly tall, it is understood that this might result in there being more whitespace on the right. The appropriate width of the figure block should be determined by the resolution and aspect ratio of the supplied image. 
+
+
 # Accompanying text
 
 All figures, figure supplements and videos should have titles. Legends are not required but will usually be provided. If titles are not present, an author query will need to be added to ask the author to provide these. If the author has only provided a legend that commences with a description of panel A (e.g. “(a) The high-resolution MS/MS spectrum of the H4K31ac peptide generated from . . .”), they will also need to be queried to provide an overall title.

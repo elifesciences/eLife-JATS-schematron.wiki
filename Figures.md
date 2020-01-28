@@ -20,6 +20,47 @@ In the PDF version of eLife articles for research content, there are three allow
 
 In each case, the legend should be the same width as the image block and the figure should occupy as much as the available space as possible, left aligned but preferably with little to no whitespace on the right. If the image is particularly tall, it is understood that this might result in there being more whitespace on the right. The appropriate width of the figure block should be determined by the resolution and aspect ratio of the supplied image. 
 
+# Reproduced images
+
+If the legend for a figure or figure supplement states that the image is ‘reprinted from’ or ‘reproduced from’, we may need to add licensing information for the reproduced elements. This will usually apply to panels within images, not whole images. 
+
+If the previously published content was published in eLife or another open-access journal using a CC BY license, there is no problem with them doing so as long as they follow the terms of the license laid out above (provide a proper citation of the work and make it clear what exactly they have reproduced).
+
+Equally if it is usually not a problem for them to ‘adapt’ previously published content. This usually means that they are not reproducing anything directly but are instead redrawing a figure or simply using the same data to create new content. Again, as long as they provide a suitable citation and state clearly, for example, that “Panel A in Figure 2 has been adapted from Smith and Jones, 2015.”
+
+However, if the authors chose to exactly reproduce a figure or section from a previously published, non-open access/CC BY article in part or in whole, it will need to be published under a separate license. This is because the original publication will have been published under a license that retains copyright. An article published in Nature, for example, will be copyright to the Nature Publishing Group, and articles published in Science will be copyright to the American Association for the Advancement of Science and so on. If eLife is to reproduce the contents of these articles, it must make it clear that the publisher retains copyright on that content, and that it is therefore not covered by the CCBY or CC0 license that covers the rest of the eLife article. The same issue applies when authors incorporate images from other copyrighted media into their figures (e.g. if they use film stills or artwork).
+
+If the authors chose to reproduce copyrighted images in their figures, they must state what has been reproduced in the legend. In addition to this, a permissions statement must be appended to the figure in the XML giving the license details for the reproduced image. For example, [Figure 1 in eLife article 13414](https://elifesciences.org/articles/13141#fig1) contains an image reproduced from the film ‘American Pie’, which is copyright to Universal Studios. The author’s legend states:
+
+“The 'American Pie' picture is reproduced with permission from Universal Studios.”
+
+The license statement added by eLife Production is:
+
+© 1999, Universal Pictures, All Rights Reserved
+Figure 1 part B photo (from the film American Pie) is reproduced with permission from Universal Studios.
+
+In the underlying XML, this is appears as:
+
+`<fig id="fig1" position="float"><object-id pub-id-type="doi">10.7554/eLife.13141.003</object-id>`
+`<label>Figure 1.</label>`
+`<caption>`
+`<title>Behavioral tasks and perturbation responses across cortical areas.</title>`
+`<p> . . . . `
+`. . . . </p>`
+`</caption>`
+`<graphic mime-subtype="x-tiff" mimetype="image" xlink:href="elife-13141-fig1-v2"/>`
+`<permissions>`
+`<copyright-statement>© 1999, Universal Pictures, All Rights Reserved</copyright-statement>`
+`<copyright-year>1999</copyright-year>`
+`<copyright-holder>Universal Pictures</copyright-holder>`
+`<license>`
+`<license-p>`
+`Figure 1 part B photo (from the film American Pie) is reproduced with permission from Universal Studios.`
+`</license-p>`
+`</license>`
+`</permissions>`
+`</fig>`
+
 
 # Accompanying text
 

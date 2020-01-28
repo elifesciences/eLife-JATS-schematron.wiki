@@ -41,7 +41,7 @@ Figure 1 part B photo (from the film American Pie) is reproduced with permission
 
 In the underlying XML, this is appears as:
 
-```
+```xml
 <fig id="fig1" position="float"><object-id pub-id-type="doi">10.7554/eLife.13141.003</object-id>
 <label>Figure 1.</label>
 <caption>

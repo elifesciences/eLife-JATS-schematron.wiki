@@ -134,7 +134,7 @@ The following rules apply to figures:
 **Example:** Example change, if appropriate.
 
 ### ID2
-**Figure X does not appear directly after the paragraph citing it. Is that correct?:**
+**Rule:** Figure X does not appear directly after the paragraph citing it. Is that correct?
 
 **Action:** What you should do if this rule fires.
 

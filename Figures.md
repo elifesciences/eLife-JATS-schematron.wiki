@@ -61,6 +61,7 @@ Figure 1 part B photo (from the film American Pie) is reproduced with permission
 </license>
 </permissions>
 </fig>
+```
 
 # Accompanying text
 

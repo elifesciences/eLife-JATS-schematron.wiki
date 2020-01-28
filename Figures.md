@@ -86,11 +86,9 @@ If articles include an unusually large number of Supplementary/Source data files
 
 NOTE: please be aware that sometimes authors may cite another article’s (for example) Figure 1 and this should not be changed into a live citation to Figure 1 in the current article. Citations of figures in other articles should be left as plain text. They can be identified by the context of the citation - for instance, “Figure 1 in Smith et al., 1990” refers to Figure 1 in Smith et al., 1990 and not to Figure 1 of the current article. Similarly, “(see Jones et al., 2000 [their Figure 2])” references Figure 2 in Jones et al., 2000 and should stay as plain text.
 
-What is allowed for each part/element in this item. Crosscheck against the protocol documents in [this folder](https://drive.google.com/drive/folders/0B2wDI5EMHiJ-UzctZnVBdWFwbzA).
+# Part labels
 
-| Component     | Contains    |  XML  | Required? |
-| ------------- |-------------|-------|:---------:|
-| What is it? | What goes in it? | `<xml-tagging>` | Yes/No |
+Part labels should be captured as such in Kriya. As far as possible, please match the figure file when adding part labels - if a figure contains labels A-G, check these have all been referred to in the legend (add author queries if not). Keep part labels in the same case throughout an article - if this is not consistent in the figure files themselves, please add an author query. If there are sub-parts (e.g. A', A'', or A(I), (II)) make sure these are also captured consistently as part labels. 
 
 # Examples
 
@@ -126,17 +124,17 @@ XML:
 * That a user will need to address
 
 ## Schematron
-List of errors and warnings that can occur, with guidance on how to solve each problem or on when it is OK to let the warning go by and not change anything.
+The following rules apply to figures:
 
 ### ID1
-**Rule:**
+**Rule:** Figure 6A - Figure citation is in the caption of the figure that it links to. Is it correct or necessary?
 
-**Action:** What you should do if this rule fires.
+**Action:** Make sure the figure citation doesn't refer to a figure from another paper. If not, it can be changed to a part label. 
 
 **Example:** Example change, if appropriate.
 
 ### ID2
-**Rule:**
+**Figure X does not appear directly after the paragraph citing it. Is that correct?:**
 
 **Action:** What you should do if this rule fires.
 

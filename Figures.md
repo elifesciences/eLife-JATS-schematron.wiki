@@ -134,7 +134,9 @@ The following rules apply to figures:
 
 **Example:** Example change, if appropriate.
 
-### fig-specific-test-3
+## Figure permissions rules 
+
+# fig-specific-test-3
 
 **Rule:** Figure X does not appear directly after the paragraph citing it. Is that correct?
 
@@ -145,6 +147,58 @@ The following rules apply to figures:
 **Rule:** Caption for Figure X contains what looks like a lower case letter at the start of a sentence.
 
 **Action:** What you should do if this rule fires.
+
+### fig-permissions-test-1 
+**Rule:** Permissions for X has a copyright-statement, but not a copyright-year or copyright-holder which is incorrect.
+
+### fig-permissions-test-2
+
+**Rule:** Permissions for X has a copyright-year, but not a copyright-statement or copyright-holder which is incorrect.
+
+### fig-permissions-test-3 
+permissions for  has a copyright-holder, but not a copyright-statement or copyright-year which is incorrect.
+
+### fig-permissions-test-4 
+permissions for  must contain a license-p element.
+
+### fig-permissions-test-5 
+permissions for  has  <copyright-statement> elements, when there can only be 0 or 1.
+
+### fig-permissions-test-6 
+permissions for  has  <copyright-holder> elements, when there can only be 0 or 1.
+
+### fig-permissions-test-7 
+permissions for  has  <copyright-year> elements, when there can only be 0 or 1.
+
+### fig-permissions-test-8 
+permissions for  has  <license> elements, when there can only be 0 or 1.
+
+### fig-permissions-test-9 
+permissions for  has a <license> element, but not <license-p> element, which is incorrect.
+
+### fig-permissions-test-10 
+permissions for  has  <license-p> elements, when there can only be 0 or 1.
+
+### fig-permissions-test-11 
+figure level permissions must either have a <copyright-statement> or a <license> element, but those for  have neither.
+
+### fig-permissions-test-12  
+permissions - the <license-p> for all rights reserved type permissions should usually end with 'further reproduction of this panel/figure would need permission from the copyright holder.', but 's doesn't. Is this correct? (There is no 'https://creativecommons.org/' type link so presumed ARR.)
+
+### reproduce-test-1 
+The caption for  contains the text 'reproduced from', but has no permissions. Is this correct?
+
+### reproduce-test-2 
+The caption for  contains the text 'reproduced with permission', but has no permissions. Is this correct?
+
+### reproduce-test-3 
+The caption for  contains the text 'adapted from ...', but has no permissions. Is this correct?
+
+### reproduce-test-4 
+The caption for  contains the text 'reprinted from', but has no permissions. Is this correct?
+
+### reproduce-test-5 
+The caption for  contains the text 'reprinted with permission', but has no permissions. Is this correct?
 
 # Further reading and links
 

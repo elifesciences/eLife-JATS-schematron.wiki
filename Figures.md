@@ -88,7 +88,7 @@ NOTE: please be aware that sometimes authors may cite another article’s (for e
 
 # Part labels
 
-Part labels should be captured as such in Kriya. As far as possible, please match the figure file when adding part labels - if a figure contains labels A-G, check these have all been referred to in the legend (add author queries if not). Keep part labels in the same case throughout an article - if this is not consistent in the figure files themselves, please add an author query. If there are sub-parts (e.g. A', A'', or A(I), (II)) make sure these are also captured consistently as part labels. 
+Part labels should be captured as such in Kriya. As far as possible, please match the figure file when adding part labels - if a figure contains labels A-G, check these have all been referred to in the legend (add author queries if not). Keep part labels in the same case throughout an article - if this is not consistent in the figure files themselves, please add an author query. If there are sub-parts that refer to figure panels (e.g. A', A'', or A(I), (II)) make sure these are also captured consistently as part labels. Labels in figures that don't refer to panels don't need to be captured as part labels. The main thing is to be consistent within an article.
 
 # Examples
 
@@ -134,12 +134,14 @@ The following rules apply to figures:
 
 **Example:** Example change, if appropriate.
 
-### ID2
+### fig-specific-test-3
+
 **Rule:** Figure X does not appear directly after the paragraph citing it. Is that correct?
 
 **Action:** What you should do if this rule fires.
 
-### ID2
+### fig-caption-test-1
+
 **Rule:** Caption for Figure X contains what looks like a lower case letter at the start of a sentence.
 
 **Action:** What you should do if this rule fires.

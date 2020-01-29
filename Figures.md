@@ -148,8 +148,8 @@ The following rules apply to figures:
 
 ## Figure permissions rules 
 
-fig-permissions-test-1 
-Rule: Permissions for X has a copyright-statement, but not a copyright-year or copyright-holder which is incorrect.
+**fig-permissions-test-1**
+**Rule:** Permissions for X has a copyright-statement, but not a copyright-year or copyright-holder which is incorrect.
 
 fig-permissions-test-2
 Rule: Permissions for X has a copyright-year, but not a copyright-statement or copyright-holder which is incorrect. 

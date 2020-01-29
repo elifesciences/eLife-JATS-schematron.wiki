@@ -134,9 +134,9 @@ The following rules apply to figures:
 
 **Example:** Example change, if appropriate.
 
-#### Figure permissions rules 
+### Figure permissions rules 
 
-# fig-specific-test-3
+### fig-specific-test-3
 
 **Rule:** Figure X does not appear directly after the paragraph citing it. Is that correct?
 

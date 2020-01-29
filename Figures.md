@@ -126,8 +126,9 @@ XML:
 ## Schematron
 The following rules apply to figures:
 
-### ID1
-**Rule:** Figure 6A - Figure citation is in the caption of the figure that it links to. Is it correct or necessary?
+### fig-xref-test-4
+
+**Rule:** Figure X - Figure citation is in the caption of the figure that it links to. Is it correct or necessary?
 
 **Action:** Make sure the figure citation doesn't refer to a figure from another paper. If not, it can be changed to a part label. 
 

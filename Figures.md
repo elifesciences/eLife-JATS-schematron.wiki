@@ -134,7 +134,7 @@ The following rules apply to figures:
 
 **Example:** Example change, if appropriate.
 
-### Figure permissions rules 
+## Figure permissions rules 
 
 ### fig-specific-test-3
 

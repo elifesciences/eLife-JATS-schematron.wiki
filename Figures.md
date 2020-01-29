@@ -189,20 +189,16 @@ permissions - the <license-p> for all rights reserved type permissions should us
 
 ### reproduce-test-1 
 **Rule:** The caption for X contains the text 'reproduced from', but has no permissions. Is this correct?
-
-**Action:** If the caption mentions a figure or part of a figure is reproduced from another paper (there should be a citation to the paper), we may need to [add permissions](Figures#reproduced-images).
-
 ### reproduce-test-2 
-The caption for  contains the text 'reproduced with permission', but has no permissions. Is this correct?
-
+**Rule:** The caption for X contains the text 'reproduced with permission', but has no permissions. Is this correct?
 ### reproduce-test-3 
-The caption for  contains the text 'adapted from ...', but has no permissions. Is this correct?
-
+**Rule:** The caption for X contains the text 'adapted from ...', but has no permissions. Is this correct?
 ### reproduce-test-4 
-The caption for  contains the text 'reprinted from', but has no permissions. Is this correct?
-
+**Rule:** The caption for X contains the text 'reprinted from', but has no permissions. Is this correct?
 ### reproduce-test-5 
-The caption for  contains the text 'reprinted with permission', but has no permissions. Is this correct?
+**Rule:** The caption for X contains the text 'reprinted with permission', but has no permissions. Is this correct?
+
+**Action:** If the caption mentions a figure or part of a figure is reproduced/reprinted from another paper (there should be a citation to the paper), we may need to [add permissions](Figures#reproduced-images).
 
 # Further reading and links
 

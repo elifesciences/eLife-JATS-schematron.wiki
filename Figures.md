@@ -70,9 +70,9 @@ If the copyrighted figure is a part of a previously published paper, add the ref
 <copyright-year>1999</copyright-year>
 <copyright-holder>Universal Pictures</copyright-holder>
 <license>
-                                          <license-p>
-                              Figure 1, lower panel, is reproduced from <xref ref-type="bibr" rid="bib45">Hughes and Sperandio, 2008</xref> with permission.</license-p>
-                                 </license>
+            <license-p>
+             Figure 1, lower panel, is reproduced from <xref ref-type="bibr" rid="bib45">Hughes and Sperandio, 2008</xref> with permission.</license-p>
+            </license>
 </permissions>
 ```
 

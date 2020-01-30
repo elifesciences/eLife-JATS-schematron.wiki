@@ -170,25 +170,25 @@ Action: Add the copyright statement, copyright year or copyright holder dependin
 permissions for  has  ```<copyright-statement>``` elements, when there can only be 0 or 1.
 
 ### fig-permissions-test-6 
-permissions for  has  <copyright-holder> elements, when there can only be 0 or 1.
+permissions for  has  ```<copyright-holder>``` elements, when there can only be 0 or 1.
 
 ### fig-permissions-test-7 
-permissions for  has  <copyright-year> elements, when there can only be 0 or 1.
+permissions for  has  ```<copyright-year>``` elements, when there can only be 0 or 1.
 
 ### fig-permissions-test-8 
-permissions for  has  <license> elements, when there can only be 0 or 1.
+permissions for  has  ```<license>``` elements, when there can only be 0 or 1.
 
 ### fig-permissions-test-9 
-permissions for  has a <license> element, but not <license-p> element, which is incorrect.
+permissions for  has a ```<license>``` element, but not ```<license-p>``` element, which is incorrect.
 
 ### fig-permissions-test-10 
-permissions for  has  <license-p> elements, when there can only be 0 or 1.
+permissions for  has  ```<license-p>``` elements, when there can only be 0 or 1.
 
 ### fig-permissions-test-11 
-figure level permissions must either have a <copyright-statement> or a <license> element, but those for  have neither.
+figure level permissions must either have a ```<copyright-statement>``` or a ```<license>``` element, but those for  have neither.
 
 ### fig-permissions-test-12  
-permissions - the <license-p> for all rights reserved type permissions should usually end with 'further reproduction of this panel/figure would need permission from the copyright holder.', but 's doesn't. Is this correct? (There is no 'https://creativecommons.org/' type link so presumed ARR.)
+permissions - the ```<license-p>``` for all rights reserved type permissions should usually end with 'further reproduction of this panel/figure would need permission from the copyright holder.', but 's doesn't. Is this correct? (There is no 'https://creativecommons.org/' type link so presumed ARR.)
 
 ### reproduce-test-1 
 **Rule:** The caption for X contains the text 'reproduced from', but has no permissions. Is this correct?

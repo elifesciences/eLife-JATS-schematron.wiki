@@ -127,32 +127,21 @@ The following rules apply to figures:
 
 **Action**: In these cases, you just need to add the copyright statement, copyright year or copyright holder depending on which is missing.
 
-### fig-permissions-test-4 
+* fig-permissions-test-4: Rule: Permissions for X must contain a license-p element.
 
-**Rule:** Permissions for X must contain a license-p element.
+* fig-permissions-test-5: Rule: permissions for X has ```<copyright-statement>``` elements, when there can only be 0 or 1.
 
-**Action:**
+* fig-permissions-test-6: Rule: permissions for X has ```<copyright-holder>``` elements, when there can only be 0 or 1.
 
-### fig-permissions-test-5 
-permissions for  has  ```<copyright-statement>``` elements, when there can only be 0 or 1.
+* fig-permissions-test-7: Rule: permissions for X has ```<copyright-year>``` elements, when there can only be 0 or 1.
 
-### fig-permissions-test-6 
-permissions for  has  ```<copyright-holder>``` elements, when there can only be 0 or 1.
+* fig-permissions-test-8: Rule: permissions for X has ```<license>``` elements, when there can only be 0 or 1.
 
-### fig-permissions-test-7 
-permissions for  has  ```<copyright-year>``` elements, when there can only be 0 or 1.
+* fig-permissions-test-9: Rule: permissions for X has a ```<license>``` element, but not ```<license-p>``` element, which is incorrect.
 
-### fig-permissions-test-8 
-permissions for  has  ```<license>``` elements, when there can only be 0 or 1.
+* fig-permissions-test-10: Rule: permissions for X has ```<license-p>``` elements, when there can only be 0 or 1.
 
-### fig-permissions-test-9 
-permissions for  has a ```<license>``` element, but not ```<license-p>``` element, which is incorrect.
-
-### fig-permissions-test-10 
-permissions for  has  ```<license-p>``` elements, when there can only be 0 or 1.
-
-### fig-permissions-test-11 
-figure level permissions must either have a ```<copyright-statement>``` or a ```<license>``` element, but those for  have neither.
+* fig-permissions-test-11: Rule: figure level permissions must either have a ```<copyright-statement>``` or a ```<license>``` element, but those for X have neither.
 
 ### fig-permissions-test-12  
 permissions - the ```<license-p>``` for all rights reserved type permissions should usually end with 'further reproduction of this panel/figure would need permission from the copyright holder.', but 's doesn't. Is this correct? (There is no 'https://creativecommons.org/' type link so presumed ARR.)

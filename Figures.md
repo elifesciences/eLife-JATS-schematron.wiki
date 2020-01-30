@@ -90,39 +90,6 @@ NOTE: please be aware that sometimes authors may cite another article’s (for e
 
 Part labels should be captured as such in Kriya. As far as possible, please match the figure file when adding part labels - if a figure contains labels A-G, check these have all been referred to in the legend (add author queries if not). Keep part labels in the same case throughout an article - if this is not consistent in the figure files themselves, please add an author query. If there are sub-parts that refer to figure panels (e.g. A', A'', or A(I), (II)) make sure these are also captured consistently as part labels. Labels in figures that don't refer to panels don't need to be captured as part labels. The main thing is to be consistent within an article.
 
-# Examples
-
-## Variant 1
-Display:
-***
-Show what it reads as.
-***
-XML:
-```
-<show>tagging</show>
-```
-
-## Variant 2 (if applicable)
-Display:
-***
-Show alternative case.
-***
-XML:
-```
-<show>tagging</show>
-```
-
-
-# Troubleshooting
-
-## General advice
-
-* A list
-* Of general points
-* To be aware of
-* And any specific quirks/issues
-* That a user will need to address
-
 ## Schematron
 The following rules apply to figures:
 
@@ -130,9 +97,13 @@ The following rules apply to figures:
 
 **Rule:** Figure X - Figure citation is in the caption of the figure that it links to. Is it correct or necessary?
 
-**Action:** Make sure the figure citation doesn't refer to a figure from another paper. If not, it can be changed to a part label. 
+**Action:** Make sure the figure citation doesn't refer to a figure from another paper. If not, it can be changed to a part label. If it refers to a figure in another paper, the citation needs to be changed to plain text.
 
-**Example:** Example change, if appropriate.
+**Example:** If the following text is in the caption of Figure 2:
+
+"See Figure 2A (Smith et al., 2020)." The 'Figure 2A' in this example should be changed to plain text.
+
+"(B) Further analysis of samples in Figure 2A." The 'Figure 2A' in this example should be changed to '(A)' as it is referring to a part label in the same figure. 
 
 ### fig-specific-test-3
 

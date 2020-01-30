@@ -62,6 +62,19 @@ Figure 1 part B photo (from the film American Pie) is reproduced with permission
 </permissions>
 </fig>
 ```
+If the copyrighted figure is a part of a previously published paper then this information needs to be added within the <license-p></license-p> tags to a reference to the article. The tagging for this is shown in the example below:
+
+```xml
+<permissions>
+<copyright-statement>© 1999, Universal Pictures, All Rights Reserved</copyright-statement>
+<copyright-year>1999</copyright-year>
+<copyright-holder>Universal Pictures</copyright-holder>
+<license>
+                                          <license-p>
+                              Figure 1, lower panel, is reproduced from <xref ref-type="bibr" rid="bib45">Hughes and                     Sperandio, 2008</xref> with permission.</license-p>
+                                 </license>
+</permissions>
+```
 
 # Accompanying text
 
@@ -128,6 +141,7 @@ The following rules apply to figures:
 **Action**: In these cases, you just need to add the copyright statement, copyright year or copyright holder depending on which is missing.
 
 * fig-permissions-test-4: Rule: Permissions for X must contain a license-p element.
+
 * fig-permissions-test-5: Rule: permissions for X has ```<copyright-statement>``` elements, when there can only be 0 or 1.
 
 * fig-permissions-test-6: Rule: permissions for X has ```<copyright-holder>``` elements, when there can only be 0 or 1.
@@ -142,19 +156,16 @@ The following rules apply to figures:
 
 * fig-permissions-test-11: Rule: figure level permissions must either have a ```<copyright-statement>``` or a ```<license>``` element, but those for X have neither.
 
-### fig-permissions-test-12  
-permissions - the ```<license-p>``` for all rights reserved type permissions should usually end with 'further reproduction of this panel/figure would need permission from the copyright holder.', but 's doesn't. Is this correct? (There is no 'https://creativecommons.org/' type link so presumed ARR.)
+**Action**: All these messages refer to either missing or extra elements. When permissions information is required, make sure each of these elements is present. See [here](Figures#reproduced-images) for an xml example of permissions information.
 
-### reproduce-test-1 
-**Rule:** The caption for X contains the text 'reproduced from', but has no permissions. Is this correct?
-### reproduce-test-2 
-**Rule:** The caption for X contains the text 'reproduced with permission', but has no permissions. Is this correct?
-### reproduce-test-3 
-**Rule:** The caption for X contains the text 'adapted from ...', but has no permissions. Is this correct?
-### reproduce-test-4 
-**Rule:** The caption for X contains the text 'reprinted from', but has no permissions. Is this correct?
-### reproduce-test-5 
-**Rule:** The caption for X contains the text 'reprinted with permission', but has no permissions. Is this correct?
+fig-permissions-test-12: Rule: permissions - the ```<license-p>``` for all rights reserved type permissions should usually end with 'further reproduction of this panel/figure would need permission from the copyright holder.', but 's doesn't. Is this correct? (There is no 'https://creativecommons.org/' type link so presumed ARR.)
+**Action**: 
+
+* reproduce-test-1: Rule: The caption for X contains the text 'reproduced from', but has no permissions. Is this correct?
+* reproduce-test-2: Rule: The caption for X contains the text 'reproduced with permission', but has no permissions. Is this correct?
+* reproduce-test-3: Rule: The caption for X contains the text 'adapted from ...', but has no permissions. Is this correct?
+* reproduce-test-4: Rule: The caption for X contains the text 'reprinted from', but has no permissions. Is this correct?
+* reproduce-test-5: Rule: The caption for X contains the text 'reprinted with permission', but has no permissions. Is this correct?
 
 **Action:** If the caption mentions a figure or part of a figure is reproduced/reprinted from another paper (there should be a citation to the paper), we may need to [add permissions](Figures#reproduced-images).
 

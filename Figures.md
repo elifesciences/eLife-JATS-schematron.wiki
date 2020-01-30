@@ -142,7 +142,7 @@ The following rules apply to figures:
 
 ### fig-caption-test-1
 
-**Rule: Caption for Figure X contains what looks like a lower case letter at the start of a sentence.
+**Rule**: Caption for Figure X contains what looks like a lower case letter at the start of a sentence.
 
 **Action:** In some cases, a sentence will begin with a lower case letter. This is fine to leave if the word is a recognised scientific term (see here for full list). Otherwise, please make sure every sentence begins with a capital letter.
 
@@ -167,7 +167,7 @@ Action: Add the copyright statement, copyright year or copyright holder dependin
 **Action:**
 
 ### fig-permissions-test-5 
-permissions for  has  <copyright-statement> elements, when there can only be 0 or 1.
+permissions for  has  ```<copyright-statement>``` elements, when there can only be 0 or 1.
 
 ### fig-permissions-test-6 
 permissions for  has  <copyright-holder> elements, when there can only be 0 or 1.

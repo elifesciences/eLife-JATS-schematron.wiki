@@ -62,7 +62,7 @@ Figure 1 part B photo (from the film American Pie) is reproduced with permission
 </permissions>
 </fig>
 ```
-If the copyrighted figure is a part of a previously published paper then this information needs to be added within the <license-p></license-p> tags to a reference to the article. The tagging for this is shown in the example below:
+If the copyrighted figure is a part of a previously published paper, add the reference to the article within the ```<license-p></license-p>``` tags. The tagging for this is shown in the example below:
 
 ```xml
 <permissions>

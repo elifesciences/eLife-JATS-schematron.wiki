@@ -119,16 +119,13 @@ The following rules apply to figures:
 
 ## Figure permissions rules 
 
-* fig-permissions-test-1
-* Rule: Permissions for X has a copyright-statement, but not a copyright-year or copyright-holder which is incorrect.
+* fig-permissions-test-1: Rule: Permissions for X has a copyright-statement, but not a copyright-year or copyright-holder which is incorrect.
 
-* fig-permissions-test-2
-* Rule: Permissions for X has a copyright-year, but not a copyright-statement or copyright-holder which is incorrect. 
+* fig-permissions-test-2: Rule: Permissions for X has a copyright-year, but not a copyright-statement or copyright-holder which is incorrect. 
 
-* fig-permissions-test-3 
-* Rule: Permissions for X has a copyright-holder, but not a copyright-statement or copyright-year which is incorrect.
+* fig-permissions-test-3: Rule: Permissions for X has a copyright-holder, but not a copyright-statement or copyright-year which is incorrect.
 
-Action: In these cases, you just need to add the copyright statement, copyright year or copyright holder depending on which is missing.
+**Action**: In these cases, you just need to add the copyright statement, copyright year or copyright holder depending on which is missing.
 
 ### fig-permissions-test-4 
 

@@ -128,7 +128,6 @@ The following rules apply to figures:
 **Action**: In these cases, you just need to add the copyright statement, copyright year or copyright holder depending on which is missing.
 
 * fig-permissions-test-4: Rule: Permissions for X must contain a license-p element.
-
 * fig-permissions-test-5: Rule: permissions for X has ```<copyright-statement>``` elements, when there can only be 0 or 1.
 
 * fig-permissions-test-6: Rule: permissions for X has ```<copyright-holder>``` elements, when there can only be 0 or 1.

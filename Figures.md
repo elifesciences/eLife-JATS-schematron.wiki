@@ -138,13 +138,13 @@ The following rules apply to figures:
 
 **Rule:** Figure X does not appear directly after the paragraph citing it. Is that correct?
 
-**Action:** What you should do if this rule fires.
+**Action:** Figures should always be placed in the XML directly after the paragraph in which they are first cited, unless the paragraph is immediately followed by a display formula, in which case the figure should be placed at the first appropriate place. This check doesn't take into account 'Figure 1-3' type links, so if the warning is linked to this type of figure citation, it can be ignored. Otherwise, make sure the figure is moved directly after its first citation.
 
 ### fig-caption-test-1
 
 **Rule: Caption for Figure X contains what looks like a lower case letter at the start of a sentence.
 
-**Action:** What you should do if this rule fires.
+**Action:** In some cases, a sentence will begin with a lower case letter. This is fine to leave if the word is a recognised scientific term (see here for full list). Otherwise, please make sure every sentence begins with a capital letter.
 
 ## Figure permissions rules 
 
@@ -154,6 +154,7 @@ Rule: Permissions for X has a copyright-statement, but not a copyright-year or c
 
 fig-permissions-test-2
 Rule: Permissions for X has a copyright-year, but not a copyright-statement or copyright-holder which is incorrect. 
+
 fig-permissions-test-3 
 Rule: Permissions for X has a copyright-holder, but not a copyright-statement or copyright-year which is incorrect.
 

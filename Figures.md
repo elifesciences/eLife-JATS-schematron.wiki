@@ -133,7 +133,7 @@ The following rules apply to figures:
 
 **Rule**: Caption for Figure X contains what looks like a lower case letter at the start of a sentence.
 
-**Action:** In some cases, a sentence will begin with a lower case letter. This is fine to leave if the word is a recognised scientific term (see here for full list). Otherwise, please make sure every sentence begins with a capital letter.
+**Action:** In some cases, a sentence will begin with a lower case letter. This is fine to leave if the word is a recognised scientific term - you can check against the rest of the article to see if it is used elsewhere. Otherwise, please make sure every sentence begins with a capital letter.
 
 ## Figure permissions rules 
 

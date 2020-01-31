@@ -132,41 +132,41 @@ The following rules apply to figures:
 
 ## Figure permissions rules 
 
-* fig-permissions-test-1: Rule: Permissions for X has a copyright-statement, but not a copyright-year or copyright-holder which is incorrect.
+### fig-permissions-test-1: Rule: Permissions for X has a copyright-statement, but not a copyright-year or copyright-holder which is incorrect.
 
-* fig-permissions-test-2: Rule: Permissions for X has a copyright-year, but not a copyright-statement or copyright-holder which is incorrect. 
+### fig-permissions-test-2: Rule: Permissions for X has a copyright-year, but not a copyright-statement or copyright-holder which is incorrect. 
 
-* fig-permissions-test-3: Rule: Permissions for X has a copyright-holder, but not a copyright-statement or copyright-year which is incorrect.
+### fig-permissions-test-3: Rule: Permissions for X has a copyright-holder, but not a copyright-statement or copyright-year which is incorrect.
 
 **Action**: In these cases, you just need to add the copyright statement, copyright year or copyright holder depending on which is missing.
 
-* fig-permissions-test-4: Rule: Permissions for X must contain a license-p element.
+### fig-permissions-test-4: Rule: Permissions for X must contain a license-p element.
 
-* fig-permissions-test-5: Rule: permissions for X has ```<copyright-statement>``` elements, when there can only be 0 or 1.
+### fig-permissions-test-5: Rule: permissions for X has ```<copyright-statement>``` elements, when there can only be 0 or 1.
 
-* fig-permissions-test-6: Rule: permissions for X has ```<copyright-holder>``` elements, when there can only be 0 or 1.
+### fig-permissions-test-6: Rule: permissions for X has ```<copyright-holder>``` elements, when there can only be 0 or 1.
 
-* fig-permissions-test-7: Rule: permissions for X has ```<copyright-year>``` elements, when there can only be 0 or 1.
+### fig-permissions-test-7: Rule: permissions for X has ```<copyright-year>``` elements, when there can only be 0 or 1.
 
-* fig-permissions-test-8: Rule: permissions for X has ```<license>``` elements, when there can only be 0 or 1.
+### fig-permissions-test-8: Rule: permissions for X has ```<license>``` elements, when there can only be 0 or 1.
 
-* fig-permissions-test-9: Rule: permissions for X has a ```<license>``` element, but not ```<license-p>``` element, which is incorrect.
+### fig-permissions-test-9: Rule: permissions for X has a ```<license>``` element, but not ```<license-p>``` element, which is incorrect.
 
-* fig-permissions-test-10: Rule: permissions for X has ```<license-p>``` elements, when there can only be 0 or 1.
+### fig-permissions-test-10: Rule: permissions for X has ```<license-p>``` elements, when there can only be 0 or 1.
 
-* fig-permissions-test-11: Rule: figure level permissions must either have a ```<copyright-statement>``` or a ```<license>``` element, but those for X have neither.
+### fig-permissions-test-11: Rule: figure level permissions must either have a ```<copyright-statement>``` or a ```<license>``` element, but those for X have neither.
 
 **Action**: All these messages refer to either missing or extra elements. When permissions information is required, make sure each of these elements is present. See [here](Figures#reproduced-images) for an xml example of permissions information.
 
-fig-permissions-test-12: Rule: permissions - the ```<license-p>``` for all rights reserved type permissions should usually end with 'further reproduction of this panel/figure would need permission from the copyright holder.', but X's doesn't. Is this correct? (There is no 'https://creativecommons.org/' type link so presumed ARR.)
+### fig-permissions-test-12: Rule: permissions - the ```<license-p>``` for all rights reserved type permissions should usually end with 'further reproduction of this panel/figure would need permission from the copyright holder.', but X's doesn't. Is this correct? (There is no 'https://creativecommons.org/' type link so presumed ARR.)
 
 **Action**: If the ```<copyright-statement>``` for a figure includes 'All rights reserved', the permissions statement should end with 'further reproduction of this panel/figure would need permission from the copyright holder' - you just need to add it in if this is missing. If there is no 'https://creativecommons.org/' type link, the schematron will automatically assume the figure permission is 'All rights reserved'.
 
-* reproduce-test-1: Rule: The caption for X contains the text 'reproduced from', but has no permissions. Is this correct?
-* reproduce-test-2: Rule: The caption for X contains the text 'reproduced with permission', but has no permissions. Is this correct?
-* reproduce-test-3: Rule: The caption for X contains the text 'adapted from ...', but has no permissions. Is this correct?
-* reproduce-test-4: Rule: The caption for X contains the text 'reprinted from', but has no permissions. Is this correct?
-* reproduce-test-5: Rule: The caption for X contains the text 'reprinted with permission', but has no permissions. Is this correct?
+### reproduce-test-1: Rule: The caption for X contains the text 'reproduced from', but has no permissions. Is this correct?
+### reproduce-test-2: Rule: The caption for X contains the text 'reproduced with permission', but has no permissions. Is this correct?
+### reproduce-test-3: Rule: The caption for X contains the text 'adapted from ...', but has no permissions. Is this correct?
+### reproduce-test-4: Rule: The caption for X contains the text 'reprinted from', but has no permissions. Is this correct?
+### reproduce-test-5: Rule: The caption for X contains the text 'reprinted with permission', but has no permissions. Is this correct?
 
 **Action:** If the caption mentions a figure or part of a figure is reproduced/reprinted from another paper (there should be a citation to the paper), we may need to [add permissions](Figures#reproduced-images).
 

@@ -101,7 +101,12 @@ NOTE: please be aware that sometimes authors may cite another article’s (for e
 
 # Part labels
 
-Part labels should be captured as such in Kriya. As far as possible, please match the figure file when adding part labels - if a figure contains labels A-G, check these have all been referred to in the legend (add author queries if not). Keep part labels in the same case throughout an article - if this is not consistent in the figure files themselves, please add an author query. If there are sub-parts that refer to figure panels (e.g. A', A'', or A(I), (II)) make sure these are also captured consistently as part labels. Labels in figures that don't refer to panels don't need to be captured as part labels. The main thing is to be consistent within an article.
+Part labels should be captured as such in Kriya. Please match the figure file when adding part labels - if a figure contains labels A-G, check these have all been referred to in the legend. If they haven't, please add one of these two author queries depending on which is missing:
+
+* The legend for Figure X refers to panel/part label X, but this has not been provided in the figure file. Please check and indicate where “X” should be inserted into the figure, or remove panel label “X” from the legend.
+* The image file for Figure “X” contains panel/part label “X”, but this has not been provided in the figure legend. Please add a reference to this panel in the figure legend, or indicate that this label can be removed.
+
+If there are sub-parts that refer to figure panels (e.g. A', A'', or A(I), (II)) and the author has cited these in the text (I.e. 'Figure 2Ai') make sure these are also captured consistently as part labels. Labels in figures that don't refer to panels (or haven't been cited in the text) don't need to be captured as part labels. The main thing is to be consistent within an article.
 
 ## Schematron
 The following rules apply to figures:

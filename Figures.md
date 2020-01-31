@@ -115,13 +115,15 @@ The following rules apply to figures:
 
 **Rule:** Figure X - Figure citation is in the caption of the figure that it links to. Is it correct or necessary?
 
-**Action:** Make sure the figure citation doesn't refer to a figure from another paper. If not, it can be changed to a part label. If it refers to a figure in another paper, the citation needs to be changed to plain text.
+**Action:** If the figure citation refers to a figure from another paper, this needs to be changed to plain text. If it is simply referring to a panel, it can be changed to a part label. 
 
 **Example:** If the following text is in the caption of Figure 2:
 
 "See Figure 2A (Smith et al., 2020)." The 'Figure 2A' in this example should be changed to plain text.
 
 "(B) Further analysis of samples in Figure 2A." The 'Figure 2A' in this example should be changed to '(A)' as it is referring to a part label in the same figure. 
+
+If the citation doesn't refer to a part label, again check if it refers to a figure from another paper - if so, change it to plain text. If not then the citation can be removed entirely.
 
 ### fig-specific-test-3
 

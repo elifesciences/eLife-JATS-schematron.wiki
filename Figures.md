@@ -172,4 +172,4 @@ The following rules apply to figures:
 
 # Further reading and links
 
-[Information about creative commons] (https://creativecommons.org/)
+[Information about creative commons](https://creativecommons.org/)

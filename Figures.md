@@ -30,50 +30,41 @@ Equally if it is usually not a problem for them to ‘adapt’ previously publis
 
 However, if the authors chose to exactly reproduce a figure or section from a previously published, non-open access/CC BY article in part or in whole, it will need to be published under a separate license. This is because the original publication will have been published under a license that retains copyright. An article published in Nature, for example, will be copyright to the Nature Publishing Group, and articles published in Science will be copyright to the American Association for the Advancement of Science and so on. If eLife is to reproduce the contents of these articles, it must make it clear that the publisher retains copyright on that content, and that it is therefore not covered by the CCBY or CC0 license that covers the rest of the eLife article. The same issue applies when authors incorporate images from other copyrighted media into their figures (e.g. if they use film stills or artwork).
 
-If the authors chose to reproduce copyrighted images in their figures, they must state what has been reproduced in the legend. In addition to this, a permissions statement must be appended to the figure in the XML giving the license details for the reproduced image. For example, [Figure 1 in eLife article 13414](https://elifesciences.org/articles/13141#fig1) contains an image reproduced from the film ‘American Pie’, which is copyright to Universal Studios. The author’s legend states:
-
-“The 'American Pie' picture is reproduced with permission from Universal Studios.”
+If the authors chose to reproduce copyrighted images in their figures, they must state what has been reproduced in the legend. In addition to this, a permissions statement must be appended to the figure in the XML giving the license details for the reproduced image. For example, [Figure 1 in eLife article 50974](https://elifesciences.org/articles/50974/figures) contains an image reproduced from another article. 
 
 The license statement added by eLife Production is:
 
-© 1999, Universal Pictures, All Rights Reserved
-Figure 1 part B photo (from the film American Pie) is reproduced with permission from Universal Studios.
+© 1997, National Academy of Sciences, USA. All rights reserved. Figure 1B is reproduced from Coppin et al. (2002) with permission. It is not covered by the CC-BY 4.0 licence and further reproduction of this panel would need permission from the copyright holder.
 
 In the underlying XML, this would appear as:
 
 ```xml
-<fig id="fig1" position="float"><object-id pub-id-type="doi">10.7554/eLife.13141.003</object-id>
+<fig id="fig1" position="float">
 <label>Figure 1.</label>
 <caption>
-<title>Behavioral tasks and perturbation responses across cortical areas.</title>
+<title>
+Force gliding assay to study multiple kinesins transporting a cargo.
+</title>
 <p> . . . . 
 . . . . </p>
 </caption>
-<graphic mime-subtype="x-tiff" mimetype="image" xlink:href="elife-13141-fig1-v2"/>
+<graphic mime-subtype="tiff" mimetype="image" xlink:href="elife-50974-fig1-v2.tif"/>
 <permissions>
-<copyright-statement>© 1999, Universal Pictures, All Rights Reserved</copyright-statement>
-<copyright-year>1999</copyright-year>
-<copyright-holder>Universal Pictures</copyright-holder>
+<copyright-statement>
+© 1997, National Academy of Sciences, USA. All rights reserved 
+</copyright-statement>
+<copyright-year>1997</copyright-year>
+<copyright-holder>National Academy of Sciences, USA.</copyright-holder>
 <license>
 <license-p>
-Figure 1 part B photo (from the film American Pie) is reproduced with permission from Universal Studios. It is not covered by the CC-BY 4.0 licence and further reproduction of this panel would need permission from the copyright holder.
+<xref ref-type="fig" rid="fig1">Figure 1B</xref>
+is reproduced from
+<xref ref-type="bibr" rid="bib12">Coppin et al. (2002)</xref>
+with permission. It is not covered by the CC-BY 4.0 licence and further reproduction of this panel would need permission from the copyright holder.
 </license-p>
 </license>
 </permissions>
 </fig>
-```
-If the copyrighted figure is a part of a previously published paper, add the reference to the article within the ```<license-p></license-p>``` tags. The tagging for this is shown in the example below:
-
-```xml
-<permissions>
-<copyright-statement>© 1999, Universal Pictures, All Rights Reserved</copyright-statement>
-<copyright-year>1999</copyright-year>
-<copyright-holder>Universal Pictures</copyright-holder>
-<license>
-            <license-p>
-             Figure 1, lower panel, is reproduced from <xref ref-type="bibr" rid="bib45">Hughes and Sperandio, 2008</xref> with permission. It is not covered by the CC-BY 4.0 licence and further reproduction of this panel would need permission from the copyright holder.</license-p>
-            </license>
-</permissions>
 ```
 
 # Accompanying text

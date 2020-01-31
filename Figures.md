@@ -172,4 +172,4 @@ fig-permissions-test-12: Rule: permissions - the ```<license-p>``` for all right
 
 # Further reading and links
 
-Where applicable, give links to related pages and external sites.
+[Information about creative commons] (https://creativecommons.org/)

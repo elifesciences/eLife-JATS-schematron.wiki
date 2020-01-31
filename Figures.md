@@ -136,7 +136,7 @@ If the citation doesn't refer to a part label, again check if it refers to a fig
 
 ### fig-permissions-test-3: Rule: Permissions for X has a copyright-holder, but not a copyright-statement or copyright-year which is incorrect.
 
-**Action**: In these cases, you just need to add the copyright statement, copyright year or copyright holder depending on which is missing.
+**Action**: In these cases, you just need to add the copyright statement, copyright year or copyright holder depending on which is missing. See [here](Figures#reproduced-images) for an xml example of permissions information.
 
 ### fig-permissions-test-4: Rule: Permissions for X must contain a license-p element.
 
@@ -158,7 +158,7 @@ If the citation doesn't refer to a part label, again check if it refers to a fig
 
 ### fig-permissions-test-12: Rule: permissions - the ```<license-p>``` for all rights reserved type permissions should usually end with 'further reproduction of this panel/figure would need permission from the copyright holder.', but X's doesn't. Is this correct? (There is no 'https://creativecommons.org/' type link so presumed ARR.)
 
-**Action**: If the ```<copyright-statement>``` for a figure includes 'All rights reserved', the permissions statement should end with 'further reproduction of this panel/figure would need permission from the copyright holder' - you just need to add it in if this is missing. If there is no 'https://creativecommons.org/' type link, the schematron will automatically assume the figure permission is 'All rights reserved'.
+**Action**: If the ```<copyright-statement>``` for a figure includes 'All rights reserved', the permissions statement should end with 'further reproduction of this panel/figure would need permission from the copyright holder' - you just need to add it in if this is missing. If there is no 'https://creativecommons.org/' type link, the schematron will automatically assume the figure permission is 'All rights reserved'. See [here](Figures#reproduced-images) for an xml example of permissions information.
 
 ### reproduce-test-1: Rule: The caption for X contains the text 'reproduced from', but has no permissions. Is this correct?
 ### reproduce-test-2: Rule: The caption for X contains the text 'reproduced with permission', but has no permissions. Is this correct?

@@ -39,7 +39,7 @@ The license statement added by eLife Production is:
 © 1999, Universal Pictures, All Rights Reserved
 Figure 1 part B photo (from the film American Pie) is reproduced with permission from Universal Studios.
 
-In the underlying XML, this is appears as:
+In the underlying XML, this would appear as:
 
 ```xml
 <fig id="fig1" position="float"><object-id pub-id-type="doi">10.7554/eLife.13141.003</object-id>
@@ -56,7 +56,7 @@ In the underlying XML, this is appears as:
 <copyright-holder>Universal Pictures</copyright-holder>
 <license>
 <license-p>
-Figure 1 part B photo (from the film American Pie) is reproduced with permission from Universal Studios.
+Figure 1 part B photo (from the film American Pie) is reproduced with permission from Universal Studios. It is not covered by the CC-BY 4.0 licence and further reproduction of this panel would need permission from the copyright holder.
 </license-p>
 </license>
 </permissions>
@@ -71,7 +71,7 @@ If the copyrighted figure is a part of a previously published paper, add the ref
 <copyright-holder>Universal Pictures</copyright-holder>
 <license>
             <license-p>
-             Figure 1, lower panel, is reproduced from <xref ref-type="bibr" rid="bib45">Hughes and Sperandio, 2008</xref> with permission.</license-p>
+             Figure 1, lower panel, is reproduced from <xref ref-type="bibr" rid="bib45">Hughes and Sperandio, 2008</xref> with permission. It is not covered by the CC-BY 4.0 licence and further reproduction of this panel would need permission from the copyright holder.</license-p>
             </license>
 </permissions>
 ```

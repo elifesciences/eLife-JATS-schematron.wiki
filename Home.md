@@ -112,5 +112,5 @@ Welcome to the eLife-JATS-schematron wiki!
 
 * Latin terms
 * Species names
-* Country names
+* [Country names](https://github.com/elifesciences/eLife-JATS-schematron/wiki/Country-names)
 * Allowed assets?

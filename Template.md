@@ -33,15 +33,11 @@ XML:
 ```
 
 
-# Troubleshooting
+# Guidance
+This section should highlight anything that a user needs to be aware of when working with this item. Add sub-sections where needed.
 
-## General advice
-
-* A list
-* Of general points
-* To be aware of
-* And any specific quirks/issues
-* That a user will need to address
+## General troubleshooting
+This section should list any general issues that can be spotted without the need to run Schematron tests such as low figure quality, broken paragraphs, badly formatted tables etc.
 
 ## Schematron
 List of errors and warnings that can occur, with guidance on how to solve each problem or on when it is OK to let the warning go by and not change anything.

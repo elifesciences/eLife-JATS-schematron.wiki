@@ -213,25 +213,33 @@ The following rules apply to Journal references:
 
 ### XXX contains an organism - 'X. laevis' - but there is no italic element with that correct capitalisation or spacing.
 
-### ref 'bib_' contains ______. 'PLOS' should be upper-case.
+### PLOS-1
+
+**Rule:** ref 'bib_' contains ______. 'PLOS' should be upper-case.
 
 **Action:** Apply the correct capitalisation.
 
 **Example:** "Plos; PLoS; Plos Biology, PLoS Medicine" change to "PLOS, PLOS, PLOS Biology, PLOS Medicine"
 
-### ref 'bib_' contains . 'PLOS ONE' should be upper-case.
+### PLOS-2
+
+**Rule:** ref 'bib_' contains . 'PLOS ONE' should be upper-case.
 
 **Action:** Apply the correct capitalisation.
 
 **Example: "Plos one; PLoS One; PLOS One" change all to "PLOS ONE"
 
-### ref 'bib_' has the doi for 'PNAS' but the title is ___, which is incorrect.
+### PNAS
+
+**Rule:** ref 'bib_' has the doi for 'PNAS' but the title is ___, which is incorrect.
 
 **Action:** Make sure that the article title corresponds to that found by following the DOI. Change the journal name to PNAS.
 
 **Example:** "Proceedings of the National Academy of Sciences, Proceedings of the National Academy of Sciences of the United States of America" should be changed to "PNAS"
 
-### ref 'bib_' contains . 'RNA' should be upper-case.
+### RNA
+
+**Rule:** ref 'bib_' contains . 'RNA' should be upper-case.
 
 **Action:** Ensure RNA is capitalised.
 
@@ -239,13 +247,17 @@ The following rules apply to Journal references:
 
 **Action:** Ensure BMJ is capitalised.
 
-### ref 'bib_' has the doi for 'G3' but the title is __ - it should be either 'G3: Genes|Genomes|Genetics' or 'G3: Genes, Genomes, Genetics'.
+### G3
+
+**Rule:** ref 'bib_' has the doi for 'G3' but the title is __ - it should be either 'G3: Genes|Genomes|Genetics' or 'G3: Genes, Genomes, Genetics'.
 
 **Action:** Due to an issue with how G3 supplies its data to PubMed/Crossref, the title will sometimes have the unicode character replacing the ':'. This will need to be corrected to the proper character.
 
 **Example:** "" should be changed to "G3: Genes|Genomes|Genetics, G3: Genes, Genomes, Genetics".
 
-### ref 'bib_' appears to contain the text 'amp', is this a broken ampersand?
+### ampersand-check
+
+**Rule:** ref 'bib_' appears to contain the text 'amp', is this a broken ampersand?
 
 ### ref 'bib_' has a source title '' which must be incorrect.
 

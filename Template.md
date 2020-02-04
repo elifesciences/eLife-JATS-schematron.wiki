@@ -34,7 +34,7 @@ XML:
 
 
 # Guidance
-This section should highlight anything that a user needs to be aware of when working with this item. Add sub-sections where needed.
+This section should highlight anything that a user needs to be aware of when working with this item. Add sub-sections where needed, but be a succinct as possible.
 
 ## General troubleshooting
 This section should list any general issues that can be spotted without the need to run Schematron tests such as low figure quality, broken paragraphs, badly formatted tables etc.

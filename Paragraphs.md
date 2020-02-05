@@ -42,10 +42,10 @@ This section should list any general issues that can be spotted without the need
 ## Schematron
 List of errors and warnings that can occur, with guidance on how to solve each problem or on when it is OK to let the warning go by and not change anything.
 
-### ID1
-**Rule:**
+### p-punctuation-test
+**Rule:** paragraph doesn't end with punctuation - Is this correct?
 
-**Action:** What you should do if this rule fires.
+**Action:** This will fire whenever a paragraph element doesn't end in punctuation. It can be ignored if it refers to lists, but otherwise, make sure every paragraph ends in punctuation. 
 
 **Example:** Example change, if appropriate.
 

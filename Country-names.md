@@ -5,40 +5,27 @@ Country names are used in a number of ways in an article including affiliations,
 
 
 # Structure
-What is allowed for each part/element in this item. Crosscheck against the protocol documents in [this folder](https://drive.google.com/drive/folders/0B2wDI5EMHiJ-UzctZnVBdWFwbzA).
 
 | Component     | Contains    |  XML  | Required? |
 | ------------- |-------------|-------|:---------:|
-| What is it? | What goes in it? | `<xml-tagging>` | Yes/No |
+| `<countries>` | 1 or more `<country>` tags | `<xml-tagging>` | Yes |
 
 # Examples
 
-## Variant 1
-Display:
-***
-Show what it reads as.
-***
-XML:
+```XML
+<countries>
+    <country country="UG">Uganda</country>
+    <country country="UA">Ukraine</country>
+    <country country="AE">United Arab Emirates</country>
+    <country country="UM">United States Minor Outlying Islands</country>
+    <country country="UY">Uruguay</country>
+</countries>
 ```
-<show>tagging</show>
-```
-
-## Variant 2 (if applicable)
-Display:
-***
-Show alternative case.
-***
-XML:
-```
-<show>tagging</show>
-```
-
 
 # Guidance
-This section should highlight anything that a user needs to be aware of when working with this item. Add sub-sections where needed, but be a succinct as possible.
 
 ## General troubleshooting
-This section should list any general issues that can be spotted without the need to run Schematron tests such as low figure quality, broken paragraphs, badly formatted tables etc.
+Ensure to check for correct capitalisation, states, counties and general spelling errors. 
 
 ## Schematron
 List of errors and warnings that can occur, with guidance on how to solve each problem or on when it is OK to let the warning go by and not change anything.
@@ -55,7 +42,7 @@ List of errors and warnings that can occur, with guidance on how to solve each p
 **Action:** Change the spelling to United States.
 
 ### united-kingdom-test-2
-**Rule:** '' is not allowed it. This should be 'United Kingdom'
+**Rule:** 'UK' is not allowed it. This should be 'United Kingdom'
 
 **Action:** Change the spelling to United Kingdom.
 

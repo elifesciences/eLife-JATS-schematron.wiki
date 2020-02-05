@@ -1,35 +1,41 @@
-This is a page about XXXXXX. If you want to know about XXXXX instead, please go [here]().
-
+This is a page about tables.
+ 
 # Description
-Briefly describe the thing this page is about
+Tables are a way to present complex information in a neat and easy to read format. These allow readers to find key points or results, whilst also attracting readers to the work. 
 
 # Structure
-What is allowed for each part/element in this item. Crosscheck against the protocol documents in [this folder](https://drive.google.com/drive/folders/0B2wDI5EMHiJ-UzctZnVBdWFwbzA).
 
 | Component     | Contains    |  XML  | Required? |
 | ------------- |-------------|-------|:---------:|
-| What is it? | What goes in it? | `<xml-tagging>` | Yes/No |
+| Table wrapper | All the table tags | `<table-wrap id="" position="">` | Yes |
+| Label | Label for the table | `<label>Table 1</label>` | Yes |
+| Caption & Title | Title for the table | `<caption><title>table title</title></caption>` | Yes |
+| Table | The main table data - one per wrapper | `<table>` | Yes |
+| Table Header | Column header information | `<thead><tr><th>Column 1</th></tr></thead>` | No |
+| Table Body | Table data | `<tbody><tr><td>Data for column 1</td></tr></tbody>` | No |
 
 # Examples
+Example of a table
 
-## Variant 1
-Display:
-***
-Show what it reads as.
-***
-XML:
-```
-<show>tagging</show>
-```
-
-## Variant 2 (if applicable)
-Display:
-***
-Show alternative case.
-***
-XML:
-```
-<show>tagging</show>
+```XML
+<table-wrap id="table1" position="float">
+  <label>Table 1</label>
+  <caption><title>Parameter values and definitions.</title></caption>
+  <table>
+    <thead>
+      <tr>
+        <th>Column 1</th>
+        <th>Column 2</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Test data A</td>
+        <td>Test data B</td>
+      </tr>
+    </tbody>
+  </table>
+</table-wrap>
 ```
 
 
@@ -44,19 +50,40 @@ XML:
 * That a user will need to address
 
 ## Schematron
-List of errors and warnings that can occur, with guidance on how to solve each problem or on when it is OK to let the warning go by and not change anything.
 
-### ID1
-**Rule:**
+### table-wrap-test-2
+**Rule:** table-wrap has more than one table - Is this correct?
 
-**Action:** What you should do if this rule fires.
+**Action:** Make sure only one table element exists inside of a `<table-wrap>`
 
-**Example:** Example change, if appropriate.
+**Example:** 
+```XML
+<table-wrap id="inlinetable1" position="anchor">
+  <table frame="hsides" rules="groups"></table>
+  <table frame="hsides" rules="groups"></table> <!-- remove this table -->
+</table-wrap>
+```
 
-### ID2
-**Rule:**
+### tr-test-2
+**Rule:** table row in body contains a th element (a header), which is unusual. Please check that this is correct.
 
-**Action:** What you should do if this rule fires.
+**Action:** Ensure that `<th>` elements are appropriately used, and not used for normal rows where a `<td>` would suffice
+
+**Example:**
+```XML
+<table>
+  <thead>
+    <tr>
+      <th>Symbol</th> <!-- this is fine as it is a header element in the thead element -->
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Parameters</th> <!-- a header on a normal table row is unusual -->
+    </tr>
+  </tbody>
+</table>
+```
 
 # Further reading and links
 

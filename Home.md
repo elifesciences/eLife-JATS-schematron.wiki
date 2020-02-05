@@ -47,7 +47,7 @@ Welcome to the eLife-JATS-schematron wiki!
 ## Body
 
 * Sections
-* Paragraphs
+* [[Paragraphs|Paragraphs]
 * Style elements
 * Citations
   * Reference citations

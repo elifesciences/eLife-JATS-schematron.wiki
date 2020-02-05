@@ -67,7 +67,7 @@ Welcome to the eLife-JATS-schematron wiki!
     * Figure source data/code
   * Chemical structures
   * Schema
-  * Tables
+  * [Tables](https://github.com/elifesciences/eLife-JATS-schematron/wiki/Tables)
     * Table source data/code
     * Table footnotes
     * Graphics in tables

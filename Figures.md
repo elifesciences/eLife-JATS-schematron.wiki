@@ -24,6 +24,37 @@ For research content (Features content templates have separate rules, see XXX):
 
 In each case, the legend should be the same width as the image block and the figure should occupy as much as the available space as possible, left aligned but preferably with little to no whitespace on the right. If the image is particularly tall, it is understood that this might result in there being more whitespace on the right. The appropriate width of the figure block should be determined by the resolution and aspect ratio of the supplied image. 
 
+# Accompanying text
+
+All figures, figure supplements and videos should have titles. Legends are not required but will usually be provided. If titles are not present, an author query will need to be added to ask the author to provide these. If the author has only provided a legend that commences with a description of panel A (e.g. “(a) The high-resolution MS/MS spectrum of the H4K31ac peptide generated from . . .”), they will also need to be queried to provide an overall title.
+
+All main figures and videos must be cited in the article text. There is no requirement for figure supplements and figure videos to be cited in the text though it is preferable that they are.
+
+If a figure, figure supplement, video or file is cited in the text but the corresponding file has not been provided, the author must be queried to provide the missing file.
+
+Each set of files - figures, videos, supplementary files and source data files  - should be cited in numerical order in the text. If citations are out of order the author should be contacted, offering them the choice of renumbering the assets or changing the out-of-order citation(s) to plain text instead of live links.
+
+It is not essential that figure supplements are cited in numerical order though, again, this is preferable.
+Check that appropriate titles (and legends) source data, source code files and supplementary files have been provided. These do not require citations in the main text, but DO need titles/legends.
+
+Check the text for citations such as Supplementary table 1, Supplementary figure 1, Table S1 etc. It may be the case that these refer to files uploaded as Supplementary file 1 etc on the system. This can be checked by opening the file and examining any titles given within. If they do correspond, update the article text accordingly.
+
+We do not allow ‘Supplementary file 1A, Supplementary file 1B, Supplementary file 1C etc’ as separate files. They will either need to be combined into a single Supplementary file 1 or renumbered as Supplementary file 1, Supplementary file 2, Supplementary file 3 etc. Do not under any circumstances split up a supplementary file if the individual parts within it have been given separate legends in the article file. The LEGENDS must be merged together, not the file split apart.
+
+Source data is often associated with figures, tables or figure supplements but it is possible that source data for the whole article can be included.
+
+If articles include an unusually large number of Supplementary/Source data files, please contact Production to see if they can be combined.
+
+NOTE: please be aware that sometimes authors may cite another article’s (for example) Figure 1 and this should not be changed into a live citation to Figure 1 in the current article. Citations of figures in other articles should be left as plain text. They can be identified by the context of the citation - for instance, “Figure 1 in Smith et al., 1990” refers to Figure 1 in Smith et al., 1990 and not to Figure 1 of the current article. Similarly, “(see Jones et al., 2000 [their Figure 2])” references Figure 2 in Jones et al., 2000 and should stay as plain text.
+
+# Part labels
+
+Part labels should be captured as such in Kriya. Please match the figure file when adding part labels - if a figure contains labels A-G, check these have all been referred to in the legend. If they haven't, please add one of these two author queries depending on which is missing:
+
+* The legend for Figure X refers to panel/part label X, but this has not been provided in the figure file. Please check and indicate where “X” should be inserted into the figure, or remove panel label “X” from the legend.
+* The image file for Figure “X” contains panel/part label “X”, but this has not been provided in the figure legend. Please add a reference to this panel in the figure legend, or indicate that this label can be removed.
+
+If there are sub-parts that refer to figure panels (e.g. A', A'', or A(I), (II)) and the author has cited these in the text (I.e. 'Figure 2Ai') make sure these are also captured consistently as part labels. Labels in figures that don't refer to panels (or haven't been cited in the text) don't need to be captured as part labels. The main thing is to be consistent within an article.
 # Reproduced images
 
 If the legend for a figure or figure supplement states that the image is ‘reprinted from’ or ‘reproduced from’, we may need to add licensing information for the reproduced elements. This will usually apply to panels within images, not whole images. 
@@ -70,38 +101,6 @@ with permission. It is not covered by the CC-BY 4.0 licence and further reproduc
 </permissions>
 </fig>
 ```
-
-# Accompanying text
-
-All figures, figure supplements and videos should have titles. Legends are not required but will usually be provided. If titles are not present, an author query will need to be added to ask the author to provide these. If the author has only provided a legend that commences with a description of panel A (e.g. “(a) The high-resolution MS/MS spectrum of the H4K31ac peptide generated from . . .”), they will also need to be queried to provide an overall title.
-
-All main figures and videos must be cited in the article text. There is no requirement for figure supplements and figure videos to be cited in the text though it is preferable that they are.
-
-If a figure, figure supplement, video or file is cited in the text but the corresponding file has not been provided, the author must be queried to provide the missing file.
-
-Each set of files - figures, videos, supplementary files and source data files  - should be cited in numerical order in the text. If citations are out of order the author should be contacted, offering them the choice of renumbering the assets or changing the out-of-order citation(s) to plain text instead of live links.
-
-It is not essential that figure supplements are cited in numerical order though, again, this is preferable.
-Check that appropriate titles (and legends) source data, source code files and supplementary files have been provided. These do not require citations in the main text, but DO need titles/legends.
-
-Check the text for citations such as Supplementary table 1, Supplementary figure 1, Table S1 etc. It may be the case that these refer to files uploaded as Supplementary file 1 etc on the system. This can be checked by opening the file and examining any titles given within. If they do correspond, update the article text accordingly.
-
-We do not allow ‘Supplementary file 1A, Supplementary file 1B, Supplementary file 1C etc’ as separate files. They will either need to be combined into a single Supplementary file 1 or renumbered as Supplementary file 1, Supplementary file 2, Supplementary file 3 etc. Do not under any circumstances split up a supplementary file if the individual parts within it have been given separate legends in the article file. The LEGENDS must be merged together, not the file split apart.
-
-Source data is often associated with figures, tables or figure supplements but it is possible that source data for the whole article can be included.
-
-If articles include an unusually large number of Supplementary/Source data files, please contact Production to see if they can be combined.
-
-NOTE: please be aware that sometimes authors may cite another article’s (for example) Figure 1 and this should not be changed into a live citation to Figure 1 in the current article. Citations of figures in other articles should be left as plain text. They can be identified by the context of the citation - for instance, “Figure 1 in Smith et al., 1990” refers to Figure 1 in Smith et al., 1990 and not to Figure 1 of the current article. Similarly, “(see Jones et al., 2000 [their Figure 2])” references Figure 2 in Jones et al., 2000 and should stay as plain text.
-
-# Part labels
-
-Part labels should be captured as such in Kriya. Please match the figure file when adding part labels - if a figure contains labels A-G, check these have all been referred to in the legend. If they haven't, please add one of these two author queries depending on which is missing:
-
-* The legend for Figure X refers to panel/part label X, but this has not been provided in the figure file. Please check and indicate where “X” should be inserted into the figure, or remove panel label “X” from the legend.
-* The image file for Figure “X” contains panel/part label “X”, but this has not been provided in the figure legend. Please add a reference to this panel in the figure legend, or indicate that this label can be removed.
-
-If there are sub-parts that refer to figure panels (e.g. A', A'', or A(I), (II)) and the author has cited these in the text (I.e. 'Figure 2Ai') make sure these are also captured consistently as part labels. Labels in figures that don't refer to panels (or haven't been cited in the text) don't need to be captured as part labels. The main thing is to be consistent within an article.
 
 ## Schematron
 The following rules apply to figures:

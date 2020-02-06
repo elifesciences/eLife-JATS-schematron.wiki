@@ -118,7 +118,7 @@ with permission. It is not covered by the CC-BY 4.0 licence and further reproduc
 </fig>
 ```
 
-# Schematron
+## Schematron
 The following rules apply to figures:
 
 ### fig-xref-test-4

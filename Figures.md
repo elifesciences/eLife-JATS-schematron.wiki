@@ -8,7 +8,9 @@ What is allowed for each part/element in this item. Crosscheck against the proto
 | ------------- |-------------|-------|:---------:|
 | What is it? | What goes in it? | `<xml-tagging>` | Yes/No |
 
-# Image files
+# Guidance
+
+## Image files
 
 Each figure and figure supplement should be checked to ensure that they are of good quality. If an image has especially poor resolution or the text is illegible, the author should be asked to provide a higher resolution version.
 

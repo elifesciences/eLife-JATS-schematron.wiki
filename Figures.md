@@ -27,7 +27,7 @@ If the authors have included unlabeled images in their article file that do not 
 
 [add examples of schema/chemical structures] 
 
-# PDF version
+## PDF version
 
 For research content (Features content templates have separate rules, see XXX):
 
@@ -39,7 +39,7 @@ For research content (Features content templates have separate rules, see XXX):
 
 In each case, the legend should be the same width as the image block and the figure should occupy as much as the available space as possible, left aligned but preferably with little to no whitespace on the right. If the image is particularly tall, it is understood that this might result in there being more whitespace on the right. The appropriate width of the figure block should be determined by the resolution and aspect ratio of the supplied image. 
 
-# Accompanying text
+## Accompanying text
 
 All figures, figure supplements and videos should have titles. Legends are not required but will usually be provided. If titles are not present, an author query will need to be added to ask the author to provide these. If the author has only provided a legend that commences with a description of panel A (e.g. “(a) The high-resolution MS/MS spectrum of the H4K31ac peptide generated from . . .”), they will also need to be queried to provide an overall title.
 
@@ -62,7 +62,7 @@ If articles include an unusually large number of Supplementary/Source data files
 
 NOTE: please be aware that sometimes authors may cite another article’s (for example) Figure 1 and this should not be changed into a live citation to Figure 1 in the current article. Citations of figures in other articles should be left as plain text. They can be identified by the context of the citation - for instance, “Figure 1 in Smith et al., 1990” refers to Figure 1 in Smith et al., 1990 and not to Figure 1 of the current article. Similarly, “(see Jones et al., 2000 [their Figure 2])” references Figure 2 in Jones et al., 2000 and should stay as plain text.
 
-# Part labels
+## Part labels
 
 Part labels should be captured as such in Kriya. Please match the figure file when adding part labels - if a figure contains labels A-G, check these have all been referred to in the legend. If they haven't, please add one of these two author queries depending on which is missing:
 

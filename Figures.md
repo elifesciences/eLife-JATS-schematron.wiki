@@ -70,7 +70,8 @@ Part labels should be captured as such in Kriya. Please match the figure file wh
 * The image file for Figure “X” contains panel/part label “X”, but this has not been provided in the figure legend. Please add a reference to this panel in the figure legend, or indicate that this label can be removed.
 
 If there are sub-parts that refer to figure panels (e.g. A', A'', or A(I), (II)) and the author has cited these in the text (I.e. 'Figure 2Ai') make sure these are also captured consistently as part labels. Labels in figures that don't refer to panels (or haven't been cited in the text) don't need to be captured as part labels. The main thing is to be consistent within an article.
-# Reproduced images
+
+## Reproduced images
 
 If the legend for a figure or figure supplement states that the image is ‘reprinted from’ or ‘reproduced from’, we may need to add licensing information for the reproduced elements. This will usually apply to panels within images, not whole images. 
 

@@ -8,9 +8,8 @@ What is allowed for each part/element in this item. Crosscheck against the proto
 
 | Component     | Contains    |  XML  | Required? |
 | ------------- |-------------|-------|:---------:|
-| What is it? | What goes in it? | `<xref ref-type="bibr" rid="bib6">Brettar et al., 2004b</xref>` | Yes/No |
-| What is it? | What goes in it? | `<xml-tagging>` | Yes/No |
-| What is it? | What goes in it? | `<xml-tagging>` | Yes/No |
+| Citation text | The human-readable text for the citation. | `<xref ref-type="bibr" rid="bib6">Brettar et al., 2004b</xref>` | Yes |
+| Reference ID | The ID number for the reference | `rid="bib6"` | Yes |
 
 # Examples
 

@@ -1,6 +1,13 @@
 # Description
 This page is about figures associated with articles. Most articles will have figures and most figures also have [figure supplements]. Figures may also also have [video supplements] and/or [source data] and/or [source code]. Figure supplements can also have these assets too. For a list of allowed assets, see [Body assets - to include allowed assets list]
 
+# Structure
+What is allowed for each part/element in this item. Crosscheck against the protocol documents in [this folder](https://drive.google.com/drive/folders/0B2wDI5EMHiJ-UzctZnVBdWFwbzA).
+
+| Component     | Contains    |  XML  | Required? |
+| ------------- |-------------|-------|:---------:|
+| What is it? | What goes in it? | `<xml-tagging>` | Yes/No |
+
 # Image files
 
 Each figure and figure supplement should be checked to ensure that they are of good quality. If an image has especially poor resolution or the text is illegible, the author should be asked to provide a higher resolution version.

@@ -1,18 +1,22 @@
 # Description
-This page is about figures associated with articles. Most articles will have figures and figure supplements, and some will also have videos, video supplements and source data or source code. 
+This page is about figures associated with articles. Most articles will have figures and most figures also have figure supplements. Figures may also also have video supplements and/or source data and/or source code. Figure supplements can also have these assets too. For a list of allowed assets, see [Body assets - to include allowed assets list]
 
 # Image files
 
 Each figure and figure supplement should be checked to ensure that they are of good quality. If an image has especially poor resolution or the text is illegible, the author should be asked to provide a higher resolution version.
 
-Please alert Production if any figures or figure supplements consist only of tables. This is strongly discouraged and we may need to contact the authors to request changing these to main tables, supplementary files or source data.
+We strongly discourage authors from providing tables represented as figures or figure supplements because figures are flat images and the contents of them cannot be mined or re-used without the need to rekey the content. The preference would be to ask the author to provide this information as a table in Word or Excel format and for this to them be added to the article. If the author has not cited this "figure" in the text (for instance because it is a figure supplement) please ask them to cite the new table in the main text.
 
-Image files containing multiple pages are not allowed. The author must be queried to supply the image as a single page or to split the individual pages up into separate figures or figure supplements.
+However, the author may also be given the option to convert it to source data. If it is a figure supplement this would become figure x - source data x; if it is a main figure this would become source data attached to the document as a whole.
+
+If an author provides a PDF of an image over multiple pages we cannot process that as a single figure.
+Use your judgment - if each "page" contains a small image that could be a part of a complete composite figure query the author to supply the image as a single page with part labels.
+If the images on each page are a full figure and combining the images into one figure would render them unreadable ask the author to split the individual pages up into separate figures or figure supplements.
 If the authors have included unlabeled images in their article file that do not correspond to the main figures, a query should be raised with eLife Production to determine how to treat these images. In most cases, these images will need to be treated as chemical structures or schema.
 
-# Figures in the PDF
+# PDF version
 
-In the PDF version of eLife articles for research content, there are three allowed sizings for figure blocks (the space into which a figure should be fitted):
+For research content (Features content templates have separate rules, see XXX):
 
 1. Full page width, across the text column and the gutter
 2. Column width, across just the width of the text column
@@ -24,7 +28,7 @@ In each case, the legend should be the same width as the image block and the fig
 
 If the legend for a figure or figure supplement states that the image is ‘reprinted from’ or ‘reproduced from’, we may need to add licensing information for the reproduced elements. This will usually apply to panels within images, not whole images. 
 
-If the previously published content was published in eLife or another open-access journal using a CC BY license, there is no problem with them doing so as long as they follow the terms of the license laid out above (provide a proper citation of the work and make it clear what exactly they have reproduced).
+If the previously published content was published under a CCBY or CC0 license, the work must be properly attributed and credited (provide full citation details and license). If this matches the license of this article it does not need to be tagged differently in the underlying XML because it is following the license of the article. However, if the article you are working on is CC0, but the reproduced figure is CCBY, this needs to be indicated in the underlying XML and so requires specific tagging.
 
 Equally if it is usually not a problem for them to ‘adapt’ previously published content. This usually means that they are not reproducing anything directly but are instead redrawing a figure or simply using the same data to create new content. Again, as long as they provide a suitable citation and state clearly, for example, that “Panel A in Figure 2 has been adapted from Smith and Jones, 2015.”
 

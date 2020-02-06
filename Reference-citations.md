@@ -1,13 +1,15 @@
 This is a page about reference citations. If you want to know about asset citations instead, please go [here]().
 
 # Description
-Reference citations
+Reference citations are citations linking to the main reference list.
 
 # Structure
 What is allowed for each part/element in this item. Crosscheck against the protocol documents in [this folder](https://drive.google.com/drive/folders/0B2wDI5EMHiJ-UzctZnVBdWFwbzA).
 
 | Component     | Contains    |  XML  | Required? |
 | ------------- |-------------|-------|:---------:|
+| What is it? | What goes in it? | `<xref ref-type="bibr" rid="bib6">Brettar et al., 2004b</xref>` | Yes/No |
+| What is it? | What goes in it? | `<xml-tagging>` | Yes/No |
 | What is it? | What goes in it? | `<xml-tagging>` | Yes/No |
 
 # Examples

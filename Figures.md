@@ -11,6 +11,8 @@ This page is about figures associated with articles. Most articles will have fig
 
 ## Image files
 
+Add link to https://github.com/elifesciences/XML-mapping/blob/master/elife_file_naming_2016_08_25.md 
+
 Each figure and figure supplement should be checked to ensure that they are of good quality. If an image has especially poor resolution or the text is illegible, the author should be asked to provide a higher resolution version.
 
 We strongly discourage authors from providing tables represented as figures or figure supplements because figures are flat images and the contents of them cannot be mined or re-used without the need to rekey the content. The preference would be to ask the author to provide this information as a table in Word or Excel format and for this to them be added to the article. If the author has not cited this "figure" in the text (for instance because it is a figure supplement) please ask them to cite the new table in the main text.

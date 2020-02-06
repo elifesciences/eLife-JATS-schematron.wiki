@@ -9,10 +9,14 @@ We strongly discourage authors from providing tables represented as figures or f
 
 However, the author may also be given the option to convert it to source data. If it is a figure supplement this would become figure x - source data x; if it is a main figure this would become source data attached to the document as a whole.
 
+[add examples of figures that should be changed to tables, and figures that can be left as is]
+
 If an author provides a PDF of an image over multiple pages we cannot process that as a single figure.
 Use your judgment - if each "page" contains a small image that could be a part of a complete composite figure query the author to supply the image as a single page with part labels.
 If the images on each page are a full figure and combining the images into one figure would render them unreadable ask the author to split the individual pages up into separate figures or figure supplements.
 If the authors have included unlabeled images in their article file that do not correspond to the main figures, a query should be raised with eLife Production to determine how to treat these images. In most cases, these images will need to be treated as chemical structures or schema.
+
+[add examples of schema/chemical structures] 
 
 # PDF version
 
@@ -21,6 +25,8 @@ For research content (Features content templates have separate rules, see XXX):
 1. Full page width, across the text column and the gutter
 2. Column width, across just the width of the text column
 3. Half-column width, occupying the left 50% of the width of the text column, with the text flowing around the image block on the right
+
+[add screenshots of these] 
 
 In each case, the legend should be the same width as the image block and the figure should occupy as much as the available space as possible, left aligned but preferably with little to no whitespace on the right. If the image is particularly tall, it is understood that this might result in there being more whitespace on the right. The appropriate width of the figure block should be determined by the resolution and aspect ratio of the supplied image. 
 
